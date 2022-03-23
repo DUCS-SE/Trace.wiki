@@ -1,27 +1,30 @@
-# Off the Chain - Blockchain Simulation Wiki
+# Welcome to Trace Wiki
 
-Add logo here.
-<!--- ![Logo](link to logo) --->
+
+## Bussiness Goals 
+
+- Reputation
+- Getting the customers to use it 
+- Use cheaper systems with good reputation
+- Generate revenue (first free in order to build a following then make it a paid service)
+- Increase networking with partners
+- Expand product services
+
+
 ## Project Description
 
-Beyond the Block consists of a web page that simulates how blockchain works. It allows a user to explore the process of block chain. At the same time, the simulator can be extended to different block chain technologies. The user can interact with the simulator, changing variables to further understand how blockchain works and how transactions are made.
+BLAALALALLALALAL
 
 ## Table of Contents
-* [System Inception](https://github.com/Developer-DUCS/BlockchainSim/wiki/System-Inception)
+* [System Inception](insert link to new page)
 <!---
 * [Updated System Inception](link to page)
 --->
-* [Sprint 1](https://github.com/Developer-DUCS/BlockchainSim/wiki/Sprint-1)
-  * [Sprint 1 Inception](https://github.com/Developer-DUCS/BlockchainSim/wiki/Sprint-1-Inception)
-  * [Sprint 1 Elaboration](https://github.com/Developer-DUCS/BlockchainSim/wiki/Sprint-1-Elaboration)
-<!---
-  * [Sprint 1 Construction](link to page)
---->
- * [Sprint 2 & 3](https://github.com/Developer-DUCS/BlockchainSim/wiki/Sprints-2-&-3)
-<!---
---->
- * [Sprint 4](https://github.com/Developer-DUCS/BlockchainSim/wiki/Sprint-4)
-<!---
---->
- * [Sprint 5](https://github.com/Developer-DUCS/BlockchainSim/wiki/Sprint-5)
-<!---
+* [Sprint 1](insert link)
+  * [Sprint 1 Inception](insert link)
+  * [Sprint 1 Elaboration](insert link)
+
+ * [Sprint 2](Insert link)
+
+
+
