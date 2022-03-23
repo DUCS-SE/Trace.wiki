@@ -1,22 +1,11 @@
 # Welcome to Trace Wiki
 
-
-## Bussiness Goals 
-
-- Reputation
-- Getting the customers to use it 
-- Use cheaper systems with good reputation
-- Generate revenue (first free in order to build a following then make it a paid service)
-- Increase networking with partners
-- Expand product services
-
-
 ## Project Description
 
 BLAALALALLALALAL
 
 ## Table of Contents
-* [System Inception](insert link to new page)
+* [System Inception](https://github.com/DUCS-SE/Trace/wiki/System-Inception)
 <!---
 * [Updated System Inception](link to page)
 --->
