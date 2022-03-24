@@ -24,10 +24,11 @@ Table here
 | Sending the results to others | Medium | 2 | It needs to be able to send a file with the results to other investigators. Requires sending data.
 |Partial results | Medium | 2 | Giving the closest match from the database if there is not a 100% one.
 | Reading results | Simple | 1 | Displaying data on the screen.
+| Contacting the company that made the shoe, or the store that sold it | Medium | 2 |Requires queries and API calls
 
-###Effort Calculation
-| PROD | Obj Points | Formula
-| ----- | -------| --------- |
+### Effort Calculation
+| PROD | Obj Points | Formula | Result
+| ----- | -------| --------- | ------- |
 
 
 
