@@ -31,6 +31,15 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Bus-R-5 | Decrease in market shares | Any decrease in market shares due to new competitors or products that enter the market. 
 | Bus-R-6 | Lawsuits | Any lawsuits that could arise from unhappy customers or faulty products.  
 
+### Business Risk Ratings
+| ID | Business Risk | Likelihood | Impact | Severity |
+| -------| ------------- | ----------- |----------- |----------- |
+| Bus-R-1 | Info here |  Info Here | Info here | Info Here
+| Bus-R-2 | Info here |  Info Here | Info here | Info Here
+| Bus-R-3 | Info here |  Info Here | Info here | Info Here
+| Bus-R-4 | Info here |  Info Here | Info here | Info Here
+| Bus-R-5 | Info here |  Info Here | Info here | Info Here
+| Bus-R-6 | Info here |  Info Here | Info here | Info Here
 
 ### Technical Risks
 | ID | Technical Risk | Likelihood |
