@@ -7,6 +7,9 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 |Screen/Report | Complexity | Obj Points | Notes|
 | ------------ | ------------- | -------------- |
 | Taking a picture of a footprint | Medium | 2 | Needs to access the camera
+| Searching a database | Difficult | 3 | It needs to access a database that might not exist
+| Saving the results | Simple | 1 | It needs to save the results to a file in the memory so they can be viewed later
+| Sending the results to others | Medium | 2 | It needs to be able to send a file with the results to other investigators. Requires sending data.
 
 ### Business Goals
 | ID | Business Goal | Description |
