@@ -21,6 +21,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Bus-R-3 | Loss of customers | Loss of any major investing customers. 
 | Bus-R-4 | Damage to workspace | Natural disasters, floods, fires, etc. 
 | Bus-R-5 | Decrease in market shares | Any decrease in market shares due to new competitors or products that enter the market. 
+| Bus-R-6 | Lawsuits | Any lawsuits that could arise from unhappy customers or faulty products.  
 
 
 ### Technical Risks
