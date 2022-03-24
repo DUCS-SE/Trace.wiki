@@ -21,3 +21,13 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Bus-R-3 | Info Here| Info Here
 | Bus-R-4 | Info Here | Info Here
 | Bus-R-5 | Info Here | Info Here
+
+
+### Technical Risks
+| ID | Technical Risk | Likelihood |
+| ---- | ------------- | ----------- |
+| Tech-R-1 | Info Here| Info Here
+| Tech-R-2 | Info| Info Here
+| Tech-R-3| Info Here| Info Here
+| Tech-R-4 | Info Here | Info Here
+| Tech-R-5 | Info Here | Info Here
