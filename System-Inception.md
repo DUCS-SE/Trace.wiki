@@ -25,6 +25,10 @@ Table here
 |Partial results | Medium | 2 | Giving the closest match from the database if there is not a 100% one.
 | Reading results | Simple | 1 | Displaying data on the screen.
 
+###Effort Calculation
+| PROD | Obj Points | Formula
+| ----- | -------| --------- |
+
 
 
 ### Business Goals
