@@ -1,6 +1,6 @@
 ### Business Goals
 | ID | Business Goal | Description |
-| -- | ------------- | ----------- |
+| ---- | ------------- | ----------- |
 | Bus-Usrs | Reputation | The goal is to build a reputation that allows our customers to use our app with trust
 | Bus-Usrs | Increase Networking with our Partners | Info Here
 | Bus-Usrs | Expand Product Services | Info Here
