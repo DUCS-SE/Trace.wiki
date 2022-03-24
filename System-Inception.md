@@ -8,15 +8,13 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 **Technology**  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; **Experience Rating**
 
 **Phone App Technologies** <br>
-### Phone App Technologies
 |Tech | Experience |
 | ----- | ------ |
 | IOS | None
 | Android | None
 
 
-**Application & Web Development** <br>
-### Application & Web Development Technologies
+**Application & Web Development Technologies** <br>
 |Tech | Experience |
 | ----- | -------- |
 | SQL | Tutorial
