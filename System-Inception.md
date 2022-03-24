@@ -4,12 +4,13 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 ![Trace - User Diagram (2)](https://user-images.githubusercontent.com/60157378/159822028-51b1f786-9edb-4e18-bcc9-7bd4ddf9763e.jpg)
 
 ### Effort Estimation
-|Screen/Report | Complexity | Obj Points | Notes|
+|Screen/Report | Complexity | Obj Points | Notes |
 | ------------ | ------------- | -------------- |
 | Taking a picture of a footprint | Medium | 2 | Needs to access the camera
 | Searching a database | Difficult | 3 | It needs to access a database that might not exist
 | Saving the results | Simple | 1 | It needs to save the results to a file in the memory so they can be viewed later
 | Sending the results to others | Medium | 2 | It needs to be able to send a file with the results to other investigators. Requires sending data.
+|Partial results | Medium | 2 | Giving the closest match from the database if there is not a 100% one.
 
 ### Business Goals
 | ID | Business Goal | Description |
