@@ -12,3 +12,12 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Bus-Usrs | Generating Revenue| We plan to make it free at first to spread out name and then when it get more popularity , it will be converted into a paid Service
 | Bus-Usrs | Info Here | Info Here
 | Bus-Val | Using Cheaper Systems | This will allow us to worry less about cost. However, the reputation should be good of the systems we are using
+
+### Business Risks
+| ID | Business Risk | Description |
+| ---- | ------------- | ----------- |
+| Bus-R-1 | Info Here| Info Here
+| Bus-R-2 | Info| Info Here
+| Bus-R-3 | Info Here| Info Here
+| Bus-R-4 | Info Here | Info Here
+| Bus-R-5 | Info Here | Info Here
