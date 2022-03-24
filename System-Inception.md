@@ -26,7 +26,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 ### Effort Estimation
 |Screen/Report | Complexity | Obj Points | Notes |
 | ---- | ------------- | ----------- | --------------- |
-| Taking/Uploading a picture of a footprint | Medium | 2 | Needs to access the camera
+| Taking/Uploading a picture of a footprint | Medium | 2 | Needs to access the camera and the gallery
 | Searching a database | Difficult | 3 | It needs to access a database that might not exist
 | Saving the results | Simple | 1 | It needs to save the results to a file in the memory so they can be viewed later
 | Sending the results to others | Medium | 2 | It needs to be able to send a file with the results to other investigators. Requires sending data.
@@ -34,7 +34,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Reading results | Simple | 1 | Displaying data on the screen.
 | Contacting the company that made the shoe, or the store that sold it | Medium | 2 |Requires queries and API calls
 
-### Effort Calculation
+### Effort Calculation (Probably needs to be changed)
 | PROD | Obj Points | Formula | Result
 | ----- | -------| --------- | ------- |
 | Low (7) | 13 | (13 * (1-0)/100)/7 | .02 PM
