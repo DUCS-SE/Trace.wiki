@@ -17,7 +17,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | ID | Business Risk | Description |
 | ---- | ------------- | ----------- |
 | Bus-R-1 | Database Breaches | Any possible release of customer data within our databases
-| Bus-R-2 | Financial Risks | Any risk that harms the cash flows of the product, whether that be going over budget or increasing debts. 
+| Bus-R-2 | Financial losses | Losses due to economic downturns or even bankruptcy.
 | Bus-R-3 | Reputation Risks | Harming the reputation of the product or company. A risk that involves unhappy customers, product failure, negative press , or even lawsuits. 
 | Bus-R-4 | Operational Risks | Any risks that hinder the operation of the team, company, or product development. These risks involve technical problems, possible natural disasters, or employee mistakes. 
 | Bus-R-5 | Info | Info
