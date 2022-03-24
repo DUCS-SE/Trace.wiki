@@ -2,7 +2,9 @@
 The following diagram provides a graphical depiction of the Trace App requirement model. The requirements/What the user can do: in this model are represented using the white background. The purple represents the constrains the user might experience during the process of using the application. Lastly, orange is meant to show the risk/security issues we would need to work on.
 
 
-Here is where we need to include our diagram
+![Trace - User Diagram](https://user-images.githubusercontent.com/60157378/159819372-65cde1e4-65ad-489e-92db-ed0b49b0efb2.jpg)
+
+
 
 ### Business Goals
 | ID | Business Goal | Description |
