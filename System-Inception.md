@@ -20,14 +20,14 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Bus-R-2 | Financial Risks | Any risk that harms the cash flows of the product, whether that be going over budget or increasing debts. 
 | Bus-R-3 | Reputation Risks | Harming the reputation of the product or company. A risk that involves unhappy customers, product failure, negative press , or even lawsuits. 
 | Bus-R-4 | Operational Risks | Any risks that hinder the operation of the team, company, or product development. These risks involve technical problems, possible natural disasters, or employee mistakes. 
-| Bus-R-5 | The app could not work | The app could frequently crash, or function incorrectly. This could result in people getting falsely accused of something. It could also ruin the reputation of the developers.
+| Bus-R-5 | Info | Info
 
 
 ### Technical Risks
 | ID | Technical Risk | Likelihood |
 | ---- | ------------- | ----------- |
-| Tech-R-1 | Info Here| Info Here
-| Tech-R-2 | Info| Info Here
-| Tech-R-3| Info Here| Info Here
+| Tech-R-1 | Returning incorrect data| Info Here
+| Tech-R-2 | Getting hacked| Info Here
+| Tech-R-3| Info here| Info Here
 | Tech-R-4 | Info Here | Info Here
 | Tech-R-5 | Info Here | Info Here
