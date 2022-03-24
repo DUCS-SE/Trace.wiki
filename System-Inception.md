@@ -29,7 +29,7 @@ Table here
 ### Effort Calculation
 | PROD | Obj Points | Formula | Result
 | ----- | -------| --------- | ------- |
-
+| Low (7) | 13 | (13 * (1-0)/100)/7 | .02 PM
 
 
 ### Business Goals
