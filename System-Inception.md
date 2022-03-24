@@ -29,6 +29,6 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | ---- | ------------- | ----------- |
 | Tech-R-1 | Returning incorrect data| Info Here
 | Tech-R-2 | Getting hacked| Info Here
-| Tech-R-3| Info here| Info Here
+| Tech-R-3| The developers are inexperienced| Info Here
 | Tech-R-4 | Info Here | Info Here
 | Tech-R-5 | Info Here | Info Here
