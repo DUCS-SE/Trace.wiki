@@ -3,6 +3,10 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 ![Trace - User Diagram (2)](https://user-images.githubusercontent.com/60157378/159822028-51b1f786-9edb-4e18-bcc9-7bd4ddf9763e.jpg)
 
+### Effort Estimation
+|User Story | Complexity | Obj Points | Notes
+| ------------ | ------------- | -------------- |
+
 ### Business Goals
 | ID | Business Goal | Description |
 | ---- | ------------- | ----------- |
