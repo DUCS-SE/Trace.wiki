@@ -12,10 +12,10 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 |   Android                                  |None                  |
 |**Application & Web Development**           |                      |
 |   SQL                                      |Tutorial              |
-|   Electron                                 |None                  |
+|   Electron                                 |Tutorial              |
 |   React Native                             |Small Scale           |
 |   BootStrap Framework                      |Tutorial              |
-|   Java                                     |Extensive             |
+|   JavaScript                               |Extensive             |
 
  * * *
 
