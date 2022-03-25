@@ -13,7 +13,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 |   Cordova                                  |Small Scale           |
 |   Flutter                                  |None                  |
 |   React Native                             |None                  |
-|**Map Technologies **                       |                      |
+|**Map Technologies**                       |                      |
 |   Google Maps                              |Tutorial              |
 |   Microsoft Bing Maps                      |None                  |
 |   OpenLayers                               |None                  |
