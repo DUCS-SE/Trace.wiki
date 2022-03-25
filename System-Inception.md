@@ -10,18 +10,10 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 |**Phone App Technologies**                  |                      |
 |   iOS                                      |None                  |
 |   Android                                  |Tutorial              |
-|   Cordova                                  |Small Scale           |
-|   Flutter                                  |None                  |
 |   React Native                             |None                  |
-|**Map Technologies**                       |                      |
-|   Google Maps                              |Tutorial              |
-|   Microsoft Bing Maps                      |None                  |
-|   OpenLayers                               |None                  |
-|   OpenStreetMap                            |None                  |
 |**Application & Web Development**           |                      |
 |   Java                                     |Extensive             |
 |   Swift                                    |None                  |
-|   HTML 5                                   |Moderate              |
 |   Javascript                               |Moderate              |
 |   JQuery Mobile                            |Small Scale           |
 |   BootStrap Framework                      |Tutprial              |
