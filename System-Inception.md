@@ -30,11 +30,12 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Reading results | Medium | 11 | Displaying data on the screen, collected from the database.
 | Contacting the company that made the shoe, or the store that sold it | Medium | 12 |Requires queries and API calls
 | Creating a guide | Simple | 10 | Creating a guide for the app
+| Creating a login screen | Difficult | 15 | Letting users log in, requires a couple of databases
 
 ### Effort Calculation 
 | PROD | Obj Points | Formula | Result
 | ----- | -------| --------- | ------- |
-| Low (7) | 93 | (93 - (1-0)/100)/7 | 13.3 PM
+| Low (7) | 108 | (108 - (1-0)/100)/7 | 25.7 PM
 
 
 ### Business Goals
