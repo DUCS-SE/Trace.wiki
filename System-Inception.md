@@ -29,7 +29,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Reading results | Medium | 11 | Displaying data on the screen, collected from the database.
 | Contacting the company that made the shoe, or the store that sold it | Medium | 12 |Requires queries and API calls
 
-### Effort Calculation (Probably needs to be changed)
+### Effort Calculation 
 | PROD | Obj Points | Formula | Result
 | ----- | -------| --------- | ------- |
 | Low (7) | 83 | (83 - (1-0)/100)/7 | 11.9 PM
