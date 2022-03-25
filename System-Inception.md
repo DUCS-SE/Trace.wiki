@@ -32,7 +32,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Saving the results | Simple | 11 | It needs to save the results to a file in the memory so they can be viewed later
 | Sending the results to others | Medium | 12 | It needs to be able to send a file with the results to other investigators. Requires sending data.
 |Partial results | Medium | 12 | Giving the closest match from the database if there is not a 100% one.
-| Reading results | Simple | 11 | Displaying data on the screen.
+| Reading results | Simple | 11 | Displaying data on the screen, collected from the database.
 | Contacting the company that made the shoe, or the store that sold it | Medium | 12 |Requires queries and API calls
 
 ### Effort Calculation (Probably needs to be changed)
