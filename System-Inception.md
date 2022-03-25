@@ -9,15 +9,12 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 |--------------------------------------------|:--------------------:|
 |**Phone App Technologies**                  |                      |
 |   iOS                                      |None                  |
-|   Android                                  |Tutorial              |
-|   React Native                             |None                  |
+|   Android                                  |None                  |
 |**Application & Web Development**           |                      |
-|   Java                                     |Extensive             |
-|   Swift                                    |None                  |
-|   Javascript                               |Moderate              |
-|   JQuery Mobile                            |Small Scale           |
-|   BootStrap Framework                      |Tutprial              |
-|   Iconic Framework                         |None                  |
+|   SQL                                      |Tutorial              |
+|   Electron                                 |None                  |
+|   React Native                             |Small Scale           |
+|   BootStrap Framework                      |Tutorial              |
 |**Web Server Scripting**                    |                      |
 |   PHP                                      |Small Scale           |
 |   Node.js                                  |Small Scale           |
