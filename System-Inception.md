@@ -30,6 +30,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 |   PHP                                      |Small Scale           |
 |   Node.js                                  |Small Scale           |
 
+ * * *
 
 ### Effort Estimation
 |Screen/Report | Complexity | Obj Points | Notes |
