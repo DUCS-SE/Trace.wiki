@@ -45,7 +45,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 ### Effort Calculation (Probably needs to be changed)
 | PROD | Obj Points | Formula | Result
 | ----- | -------| --------- | ------- |
-| Low (7) | 13 | (13 * (1-0)/100)/7 | .02 PM
+| Low (7) | 83 | (83 * (1-0)/100)/7 | .12 PM
 
 
 ### Business Goals
