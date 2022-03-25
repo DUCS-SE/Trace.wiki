@@ -15,9 +15,6 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 |   Electron                                 |None                  |
 |   React Native                             |Small Scale           |
 |   BootStrap Framework                      |Tutorial              |
-|**Web Server Scripting**                    |                      |
-|   PHP                                      |Small Scale           |
-|   Node.js                                  |Small Scale           |
 
  * * *
 
