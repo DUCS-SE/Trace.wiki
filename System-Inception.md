@@ -28,11 +28,12 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 |Partial results | Medium | 12 | Giving the closest match from the database if there is not a 100% one.
 | Reading results | Medium | 11 | Displaying data on the screen, collected from the database.
 | Contacting the company that made the shoe, or the store that sold it | Medium | 12 |Requires queries and API calls
+| Creating a guide | Simple | 10 | Creating a guide for the app
 
 ### Effort Calculation 
 | PROD | Obj Points | Formula | Result
 | ----- | -------| --------- | ------- |
-| Low (7) | 83 | (83 - (1-0)/100)/7 | 11.9 PM
+| Low (7) | 93 | (93 - (1-0)/100)/7 | 13.3 PM
 
 
 ### Business Goals
