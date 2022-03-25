@@ -10,11 +10,10 @@ An app that will help with a way of tracking someone, depending on the sole prin
 <!---
 * [Updated System Inception](link to page)
 --->
-* [Sprint 1](insert link)
-  * [Sprint 1 Inception](insert link)
-  * [Sprint 1 Elaboration](insert link)
+* [Sprint 0](insert link)
+  * [Sprint 0 Inception](insert link)
 
- * [Sprint 2](Insert link)
+ * [Sprint 1](Insert link)
 
 
 
