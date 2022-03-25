@@ -12,6 +12,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | ----- | ------ |
 | IOS | None
 | Android | None
+| React Native | Tutorial
 
 
 **Application & Web Development Technologies** <br>
