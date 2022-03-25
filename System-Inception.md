@@ -7,24 +7,28 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 |Technology                                  |  Experience Rating   |
 |--------------------------------------------|:--------------------:|
-
-**Phone App Technologies** <br>
-|Tech | Experience |
-| ----- | ------ |
-| IOS | None
-| Android | None
-
-
-
-**Application & Web Development Technologies** <br>
-|Tech | Experience |
-| ----- | -------- |
-| SQL | Tutorial
-| HTML | Tutorial
-| Electron | None
-| React Native | Tutorial
-
-
+|**Phone App Technologies**                  |                      |
+|   iOS                                      |None                  |
+|   Android                                  |Tutorial              |
+|   Cordova                                  |Small Scale           |
+|   Flutter                                  |None                  |
+|   React Native                             |None                  |
+|**Map Technologies **                       |                      |
+|   Google Maps                              |Tutorial              |
+|   Microsoft Bing Maps                      |None                  |
+|   OpenLayers                               |None                  |
+|   OpenStreetMap                            |None                  |
+|**Application & Web Development**           |                      |
+|   Java                                     |Extensive             |
+|   Swift                                    |None                  |
+|   HTML 5                                   |Moderate              |
+|   Javascript                               |Moderate              |
+|   JQuery Mobile                            |Small Scale           |
+|   BootStrap Framework                      |Tutprial              |
+|   Iconic Framework                         |None                  |
+|**Web Server Scripting**                    |                      |
+|   PHP                                      |Small Scale           |
+|   Node.js                                  |Small Scale           |
 
 
 ### Effort Estimation
