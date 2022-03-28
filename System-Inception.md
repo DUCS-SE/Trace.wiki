@@ -19,7 +19,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
  * * *
 
-### Effort Estimation
+## Effort Estimation
 |Screen/Report | Complexity | Obj Points | Notes |
 | ---- | ------------- | ----------- | --------------- |
 | Taking/Uploading a picture of a footprint | Medium | 12 | Needs to access the camera and the gallery
@@ -32,13 +32,16 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Creating a guide | Simple | 10 | Creating a guide for the app
 | Creating a login screen | Difficult | 15 | Letting users log in, requires a couple of databases
 
-### Effort Calculation 
+* * *
+
+## Effort Calculation 
 | PROD | Obj Points | Formula | Result
 | ----- | -------| --------- | ------- |
 | Low (7) | 108 | (108 - (1-0)/100)/7 | 15.4 PM
 
+* * *
 
-### Business Goals
+## Business Goals
 | ID | Business Goal | Description |
 | ---- | ------------- | ----------- |
 | Bus-Usrs | Reputation | The goal is to build a reputation that allows our customers to use our app with trust
@@ -48,7 +51,9 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Bus-Usrs | Info Here | Info Here
 | Bus-Val | Using Cheaper Systems | This will allow us to worry less about cost. However, the reputation should be good of the systems we are using
 
-### Business Risks
+* * *
+
+## Business Risks
 | ID | Business Risk | Description |
 | ---- | ------------- | ----------- |
 | Bus-R-1 | Database Breaches | Any possible release of customer data within our databases
@@ -58,7 +63,9 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Bus-R-5 | Decrease in market shares | Any decrease in market shares due to new competitors or products that enter the market. 
 | Bus-R-6 | Lawsuits | Any lawsuits that could arise from unhappy customers or faulty products.  
 
-### Business Risk Ratings
+* * *
+
+## Business Risk Ratings
 | ID | Business Risk | Likelihood | Impact | Severity |
 | -------| ------------- | ----------- |----------- |----------- |
 | Bus-R-1 | Database Breaches |  Likely | There would be a breach in the privacy of the users. This would reduce the confidence people had in using the app. It could also put people in danger. | Severe
@@ -68,7 +75,9 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Bus-R-5 | Decrease in market shares |  Info Here | Info here | Info Here
 | Bus-R-6 | Lawsuits |  Info Here | Getting sued is damaging to our reputation. It can also come with a substantial financial loss. | Info Here
 
-### Technical Risks
+* * *
+
+## Technical Risks
 | ID | Technical Risk | Likelihood |
 | ---- | ------------- | ----------- |
 | Tech-R-1 | Returning incorrect data| Likely
@@ -76,3 +85,5 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Tech-R-3| The developers are inexperienced| Very likely
 | Tech-R-4 | The app could be poorly designed or outdated | Info Here
 | Tech-R-5 | Info Here | Info Here
+
+* * *
