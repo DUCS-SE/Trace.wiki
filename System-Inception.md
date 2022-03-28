@@ -95,3 +95,5 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Tech-R-5 | Info Here | Info Here
 
 * * *
+
+## Initial Architecture
