@@ -42,8 +42,8 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | ID | Business Goal | Description |
 | ---- | ------------- | ----------- |
 | Bus-Usrs | Reputation | The goal is to build a reputation that allows our customers to use our app with trust
-| Bus-Usrs | Increase Networking with our Partners | Info Here
-| Bus-Usrs | Expand Product Services | Info Here
+| Bus-Usrs | Increase Networking with our Partners | Working with others to provide a better service
+| Bus-Usrs | Expand Product Services | Having our app do more
 | Bus-Usrs | Generating Revenue| We plan to make it free at first to spread out name and then when it get more popularity , it will be converted into a paid Service
 | Bus-Usrs | Info Here | Info Here
 | Bus-Val | Using Cheaper Systems | This will allow us to worry less about cost. However, the reputation should be good of the systems we are using
@@ -61,12 +61,12 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 ### Business Risk Ratings
 | ID | Business Risk | Likelihood | Impact | Severity |
 | -------| ------------- | ----------- |----------- |----------- |
-| Bus-R-1 | Info here |  Info Here | Info here | Info Here
-| Bus-R-2 | Info here |  Info Here | Info here | Info Here
-| Bus-R-3 | Info here |  Info Here | Info here | Info Here
-| Bus-R-4 | Info here |  Info Here | Info here | Info Here
-| Bus-R-5 | Info here |  Info Here | Info here | Info Here
-| Bus-R-6 | Info here |  Info Here | Info here | Info Here
+| Bus-R-1 | Database Breaches |  Info Here | There would be a breach in the privacy of the users. This would reduce the confidence people had in using the app. It could also put people in danger. | Info Here
+| Bus-R-2 | Financial losses |  Info Here | We would lose money. This could result in us going bankrupt. | Info Here
+| Bus-R-3 | Loss of customers |  Info Here | Info here | Info Here
+| Bus-R-4 | Damage to workspace |  Info Here |  It would result in a disruption of service and operations. It would also result in a financial loss to fix the damage | Info Here
+| Bus-R-5 | Decrease in market shares |  Info Here | Info here | Info Here
+| Bus-R-6 | Lawsuits |  Info Here | Getting sued is damaging to our reputation. It can also come with a substantial financial loss. | Info Here
 
 ### Technical Risks
 | ID | Technical Risk | Likelihood |
