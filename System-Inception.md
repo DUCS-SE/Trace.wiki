@@ -5,6 +5,10 @@ Product Users
 | Investigator | An Investigator is person who uses the app to take a picture of a shoe sole and use it in investigations.| 
 | Developer | A Developer is a person who can add additional information. Improve the functionality of the app. They can also modify an existing app. A developer too could use the app for free, however, there is no real need for it. An investigator, however, is not a Developer. | 
 
+* * *
+
+## Backlog
+**Label** &nbsp &nbsp &nbsp &nbsp &nbsp **User Story**
 
 ## Use Case Diagram
 The following diagram provides a graphical depiction of the Trace App requirement model. The requirements/What the user can do: in this model are represented using the white background. The purple represents the constrains the user might experience during the process of using the application. Lastly, orange is meant to show the risk/security issues we would need to work on.
