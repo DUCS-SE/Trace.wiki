@@ -1,4 +1,12 @@
-### Use Case Diagram
+## Requirements Model
+Product Users
+| **User** | **Description** | 
+| ---- | ------------- | 
+| Investigator | Info Here | 
+| Developer | Info Here | 
+
+
+## Use Case Diagram
 The following diagram provides a graphical depiction of the Trace App requirement model. The requirements/What the user can do: in this model are represented using the white background. The purple represents the constrains the user might experience during the process of using the application. Lastly, orange is meant to show the risk/security issues we would need to work on.
 
 ![Trace - User Diagram (2)](https://user-images.githubusercontent.com/60157378/159822028-51b1f786-9edb-4e18-bcc9-7bd4ddf9763e.jpg)
