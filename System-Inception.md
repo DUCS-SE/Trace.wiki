@@ -61,8 +61,8 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 ### Business Risk Ratings
 | ID | Business Risk | Likelihood | Impact | Severity |
 | -------| ------------- | ----------- |----------- |----------- |
-| Bus-R-1 | Database Breaches |  Info Here | There would be a breach in the privacy of the users. This would reduce the confidence people had in using the app. It could also put people in danger. | Info Here
-| Bus-R-2 | Financial losses |  Info Here | We would lose money. This could result in us going bankrupt. | Info Here
+| Bus-R-1 | Database Breaches |  Likely | There would be a breach in the privacy of the users. This would reduce the confidence people had in using the app. It could also put people in danger. | Severe
+| Bus-R-2 | Financial losses |  Very Likely | We would lose money. This could result in us going bankrupt. | Moderate
 | Bus-R-3 | Loss of customers |  Info Here | Info here | Info Here
 | Bus-R-4 | Damage to workspace |  Info Here |  It would result in a disruption of service and operations. It would also result in a financial loss to fix the damage | Info Here
 | Bus-R-5 | Decrease in market shares |  Info Here | Info here | Info Here
