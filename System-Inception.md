@@ -71,8 +71,8 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 ### Technical Risks
 | ID | Technical Risk | Likelihood |
 | ---- | ------------- | ----------- |
-| Tech-R-1 | Returning incorrect data| Info Here
-| Tech-R-2 | Getting hacked| Info Here
-| Tech-R-3| The developers are inexperienced| Info Here
+| Tech-R-1 | Returning incorrect data| Likely
+| Tech-R-2 | Getting hacked| Likely
+| Tech-R-3| The developers are inexperienced| Very likely
 | Tech-R-4 | Info Here | Info Here
 | Tech-R-5 | Info Here | Info Here
