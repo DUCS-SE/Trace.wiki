@@ -9,9 +9,14 @@ Product Users
 
 ## Backlog
 |**Label**                                  |  **User Story**   |
-|-------------------------------------------|:--------------------:|
-|                 | As a Investigator |
-|                 | As a Developer    |
+|----------------|:--------------------:|
+| Take Pictures | As a Investigator |
+| Save Data | As a Investigator |
+| Share Data | As a Investigator |
+| Contact shoe companies | As a Investigator |
+| View information | As a Investigator |
+| Stylizing | As a Investigator |
+| Modify sources  | As a Developer    |
 
 ## Use Case Diagram
 The following diagram provides a graphical depiction of the Trace App requirement model. The requirements/What the user can do: in this model are represented using the white background. The purple represents the constrains the user might experience during the process of using the application. Lastly, orange is meant to show the risk/security issues we would need to work on.
@@ -82,12 +87,12 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 ## Business Risk Ratings
 | ID | Business Risk | Likelihood | Impact | Severity |
 | -------| ------------- | ----------- |----------- |----------- |
-| Bus-R-1 | Database Breaches |  Likely | There would be a breach in the privacy of the users. This would reduce the confidence people had in using the app. It could also put people in danger. | Severe
-| Bus-R-2 | Financial losses |  Very Likely | We would lose money. This could result in us going bankrupt. | Moderate
-| Bus-R-3 | Loss of customers |  Info Here | Info here | Info Here
-| Bus-R-4 | Damage to workspace |  Info Here |  It would result in a disruption of service and operations. It would also result in a financial loss to fix the damage | Info Here
-| Bus-R-5 | Decrease in market shares |  Info Here | Info here | Info Here
-| Bus-R-6 | Lawsuits |  Low | Getting sued is damaging to our reputation. It can also come with a substantial financial loss. | Info Here
+| Bus-R-1 | Database Breaches |  Likely | There would be a breach in the privacy of the users. This would reduce the confidence people had in using the app. It could also put people in danger. | Major
+| Bus-R-2 | Financial losses |  Unlikely | We would lose money. This could result in us going bankrupt. | Minor
+| Bus-R-3 | Loss of customers |  Unlikely | Due to lack of trust we could lose customers and that could also happen if we had bad reputation. Perhaps might be complicated to use. | Minor
+| Bus-R-4 | Damage to workspace |  Likely |  It would result in a disruption of service and operations. It would also result in a financial loss to fix the damage | Major
+| Bus-R-5 | Decrease in market shares |  Possible | Meaning that the competition is intensified, the costs are risen. Which would hurt both the profitability and competitive positions. | Moderate
+| Bus-R-6 | Lawsuits |  Rare | Getting sued is damaging to our reputation. It can also come with a substantial financial loss. | Insignificant
 
 * * *
 
