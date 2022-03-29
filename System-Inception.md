@@ -63,7 +63,6 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Bus-Usrs | Increase Networking with our Partners | Working with others to provide a better service
 | Bus-Usrs | Expand Product Services | Having our app do more
 | Bus-Usrs | Generating Revenue| We plan to make it free at first to spread out name and then when it get more popularity , it will be converted into a paid Service
-| Bus-Usrs | Info Here | Info Here
 | Bus-Val | Using Cheaper Systems | This will allow us to worry less about cost. However, the reputation should be good of the systems we are using
 
 * * *
@@ -88,18 +87,21 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Bus-R-3 | Loss of customers |  Info Here | Info here | Info Here
 | Bus-R-4 | Damage to workspace |  Info Here |  It would result in a disruption of service and operations. It would also result in a financial loss to fix the damage | Info Here
 | Bus-R-5 | Decrease in market shares |  Info Here | Info here | Info Here
-| Bus-R-6 | Lawsuits |  Info Here | Getting sued is damaging to our reputation. It can also come with a substantial financial loss. | Info Here
+| Bus-R-6 | Lawsuits |  Low | Getting sued is damaging to our reputation. It can also come with a substantial financial loss. | Info Here
 
 * * *
 
 ## Technical Risks
 | ID | Technical Risk | Likelihood |
 | ---- | ------------- | ----------- |
-| Tech-R-1 | Returning incorrect data| Likely
+| Tech-R-1 | Returning incorrect data| Low
 | Tech-R-2 | Getting hacked| Likely
-| Tech-R-3| The developers are inexperienced| Very likely
-| Tech-R-4 | The app could be poorly designed or outdated | Info Here
-| Tech-R-5 | Info Here | Info Here
+| Tech-R-3 | The developers are inexperienced| Very likely
+| Tech-R-4 | The app could be poorly designed or outdated | Moderate
+| Tech-R-5 | Testing is insufficient to cover requirements | High
+| Tech-R-6 | Unreliable Data Storage  | Moderate
+| Tech-R-7 | Poor authentication & authorization | Low
+| Tech-R-8 | Unintended data leakage | Moderate
 
 * * *
 
