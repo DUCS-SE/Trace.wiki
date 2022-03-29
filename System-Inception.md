@@ -10,12 +10,12 @@ Product Users
 ## Backlog
 |**Label**                                  |  **User Story**   |
 |----------------|:--------------------:|
-| Take Pictures | *As a Investigator* |
-| Save Data | *As a Investigator* |
-| Share Data | *As a Investigator* |
-| Contact shoe companies | *As a Investigator* |
-| View information | *As a Investigator* |
-| Stylizing | *As a Investigator* |
+| Take Pictures | *As an Investigator* |
+| Save Data | *As an Investigator* |
+| Share Data | *As an Investigator* |
+| Contact shoe companies | *As an Investigator* |
+| View information | *As an Investigator* |
+| Stylizing | *As an Investigator* |
 | Modify sources  | *As a Developer* |
 
 ## Use Case Diagram
