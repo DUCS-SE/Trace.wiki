@@ -43,10 +43,10 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 |**Technology**                             |  **Experience Rating** |
 |--------------------------------------------|:--------------------:|
-|**Phone App Technologies**                  |                      |
+|:**Phone App Technologies**:                 |                      |
 |   iOS                                      |None                  |
 |   Android                                  |None                  |
-|**Application & Web Development**           |                      |
+|:**Application & Web Development**:          |                      |
 |   SQL                                      |Tutorial              |
 |   Electron                                 |Tutorial              |
 |   React Native                             |Small Scale           |
