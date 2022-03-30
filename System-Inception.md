@@ -25,10 +25,10 @@ Product Users
 | Modify Sources  | *As a Developer I would to be able to modify sources since information from companies is constantly being updated and changed, that way the information is constantly updated.* |
 | Encrypt Data Exchange  | *As a Developer it is crucial that the users data to be encrypted. Since the app is going to be used between government workers and investigators I cannot allow any data leaks. This could harm the companies reputation and release information that the public should not have access to. When data is being shared between departments I would not want hackers hands to be on the data.* |
 | Code Tests  | *As a Developer to make sure the application is running smoothly, I would have to perform code tests. This will show me what I will have to work on more, or what needs to be improved.* |
-| Link Data from Database to the App | *As a Developer * |
-| Edit/ Fix Code Issues| *As a Developer * |
+| Link Data from Database to the App | *As a Developer the way this application would work is when I will have access to external sources, like Shoe companies, permission from the government to use customers data. Information of different security departments. For the Investigator to be able to use the app it has to provide information, and the way to do it is link the data from the multiple databases to the app.* |
+| Edit/ Fix Code Issues| *As a Developer I am able to find and fix issues within the code of the program. That way I can solve issues and it will not mess with the work of the Investigators. Also, it will allow me not to loose any customers or have a negative perspective of the application.* |
 | Make Guide for the User | *As a Developer it is my responsibility to teach the user to use the application, and what better way then create a user guide. That way they could see exactly what to do and how to do it.* |
-| Make sure User is Verified | *As a Developer * |
+| Make sure User is Verified | *As a Developer I would not want a person or a department pretending to be another department. So, I would have to create a way where a user or a team would prove that they are part of an official organization and prove to be who they are. Making sure the information they provided when making the profile is accurate and trustworthy.* |
 
 * * *
 
