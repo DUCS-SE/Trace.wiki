@@ -17,17 +17,17 @@ Product Users
 | View Information | *As an Investigator I would like to see the information provided about the shoe print after taking a picture of it. The information would help in solving cases.* |
 | Stylizing | *As an Investigator I would want to be given the opportunity to stylize the way I see the information on the site. Change the font size, make things bold, underlined, highlighted. Make it a dark or light mode.* |
 | Leave Comments  | *As an Investigator I want to leave a comment under some information, so that could be a way of analyzing. Also, when I share the data other departments would be able to see the comments I make.* |
-| Authenticate/Authorize  | *As an Investigator * |
-| Read Others Comments  | *As an Investigator * |
-| Make an Account  | *As an Investigator * |
-| Be able to be given matches if one option isn't possible  | *As an Investigator * |
-| Follow the Guide  | *As an Investigator * |
+| Authenticate/Authorize  | *As an Investigator I would like the data to be encrypted and only I or my team would have access to it, that is why authentication would be a way to secure the data. Double authentication would be even better since it is an extra step.* |
+| Read Others Comments  | *As an Investigator I would like the opportunity to be able to read others comments, and answer to them or even add to them. That way we could keep the conversation going if we are in different locations.* |
+| Make an Account  | *As an Investigator I want to make an account for the department I work in, and everyone in that department could have access to the account. This will make communication, commenting easier.* |
+| Be able to be given matches if one option isn't possible  | *As an Investigator I would want to have an option of having close matches, if one perfect match wasn't found. That way it would take away all the other matches that I do not need and make searching simpler, and less time consuming.* |
+| Follow the Guide  | *As an Investigator since I would be new to the app, I would like to have a guide on how to use the application. Perhaps a screen or some videos on what to do.* |
 | Modify Sources  | *As a Developer I would to be able to modify sources since information from companies is constantly being updated and changed, that way the information is constantly updated.* |
-| Encrypt Data Exchange  | *As a Developer * |
-| Code Tests  | *As a Developer * |
+| Encrypt Data Exchange  | *As a Developer it is crucial that the users data to be encrypted. Since the app is going to be used between government workers and investigators I cannot allow any data leaks. This could harm the companies reputation and release information that the public should not have access to. When data is being shared between departments I would not want hackers hands to be on the data.* |
+| Code Tests  | *As a Developer to make sure the application is running smoothly, I would have to perform code tests. This will show me what I will have to work on more, or what needs to be improved.* |
 | Link Data from Database to the App | *As a Developer * |
 | Edit/ Fix Code Issues| *As a Developer * |
-| Make Guide for the User | *As a Developer * |
+| Make Guide for the User | *As a Developer it is my responsibility to teach the user to use the application, and what better way then create a user guide. That way they could see exactly what to do and how to do it.* |
 | Make sure User is Verified | *As a Developer * |
 
 * * *
@@ -41,7 +41,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 ## Technology Plan
 
-|**Technology **                             |  **Experience Rating** |
+|**Technology**                             |  **Experience Rating** |
 |--------------------------------------------|:--------------------:|
 |**Phone App Technologies**                  |                      |
 |   iOS                                      |None                  |
