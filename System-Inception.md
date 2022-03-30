@@ -96,7 +96,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 * * *
 
-## Technical Risks
+## Technical Risks and Severity
 | ID | Technical Risk | Likelihood | Bus-Mkt | Bus-Users | Bus-Val |
 | ---- | ------------- | ----------- |---|---|---|
 | Tech-R-1 | Returning incorrect data| Low |  |  |  |
@@ -110,17 +110,4 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 * * *
 
-## Technical Risk Severity
-| Risk ID | Risk | Bus-Mkt | Bus-Users | Bus-Val |
-|---|---|---|---|---|
-| Tech-R-1 |  |  |  |  |
-| Tech-R-2 |  |  |  |  |
-| Tech-R-3 |  |  |  |  |
-| Tech-R-4 |  |  |  |  |
-| Tech-R-5 |  |  |  |  |
-| Tech-R-6 |  |  |  |  |
-| Tech-R-7 |  |  |  |  |
-| Tech-R-8 |  |  |  |  |
-
-* * *
 ## Initial Architecture
