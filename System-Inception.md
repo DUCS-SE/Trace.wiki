@@ -10,12 +10,13 @@ Product Users
 ## Backlog
 |**Label**                                  |  **User Story**   |
 |----------------|:--------------------:|
-| Take Pictures | *As an Investigator* |
-| Save Data | *As an Investigator* |
-| Share Data | *As an Investigator* |
-| Contact shoe companies | *As an Investigator* |
-| View information | *As an Investigator* |
-| Stylizing | *As an Investigator* |
+| Take Pictures | *As an Investigator I want to be able to take pictures of the shoe print, when there is an investigation happening, to be able gather some information.* |
+| Save Data | *As an Investigator I would like to be able to save the data I am shown so that I can have access to it anytime.* |
+| Share Data | *As an Investigator I would like to be able to share the data between other investigators or departments. So that we could together analyze the data.* |
+| Contact shoe companies | *As an Investigator after finding out information on what company the shoe was made in, I would like to be able to contact that company and ask them further details.* |
+| View information | *As an Investigator I would like to see the information provided about the shoe print after taking a picture of it. The information would help in solving cases.* |
+| Stylizing | *As an Investigator I would want to be given the opportunity to stylize the way I see the information on the site. Change the font size, make things bold, underlined, highlighted. Make it a dark or light mode.* |
+| Leave Comments  | *As an Investigator I want to leave a comment under some information, so that could be a way of analyzing. Also, when I share the data other departments would be able to see the comments I make.* |
 | Modify sources  | *As a Developer* |
 
 * * *
