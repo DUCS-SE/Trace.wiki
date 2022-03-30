@@ -9,7 +9,7 @@ Product Users
 
 ## Backlog
 |**Label**|  **User Story**   |
-|----------------|:--------------------:|
+|:-----:|:---------:|
 | Take Pictures | *As an Investigator I want to be able to take pictures of the shoe print, when there is an investigation happening, to be able gather some information.* |
 | Save Analysis | *As an Investigator I would like to be able to save the analysis/data I am shown so that I can have access to it anytime.* |
 | Share Analysis | *As an Investigator I would like to be able to share the data between other investigators or departments. So that we could together analyze the data.* |
@@ -41,7 +41,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 ## Technology Plan
 
-|**Technology **                                 |  **Experience Rating** |
+|**Technology **                             |  **Experience Rating** |
 |--------------------------------------------|:--------------------:|
 |**Phone App Technologies**                  |                      |
 |   iOS                                      |None                  |
