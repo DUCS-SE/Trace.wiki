@@ -65,8 +65,8 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | ID | Business Goal | Description |
 | ---- | ------------- | ----------- |
 | Bus-Usrs | Reputation | The goal is to build a reputation that allows our customers to use our app with trust
-| Bus-Usrs | Increase Networking with our Partners | Working with others to provide a better service
-| Bus-Usrs | Expand Product Services | Having our app do more
+| Bus-Mkt | Increase Networking with our Partners | Working with others to provide a better service, creating a better market for the app
+| Bus-Val | Expand Product Services | Having our app do more
 | Bus-Usrs | Generating Revenue| We plan to make it free at first to spread out name and then when it get more popularity , it will be converted into a paid Service
 | Bus-Val | Using Cheaper Systems | This will allow us to worry less about cost. However, the reputation should be good of the systems we are using
 
