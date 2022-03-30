@@ -29,7 +29,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 ## Technology Plan
 
-|Technology                                  |  Experience Rating   |
+|**Technology **                                 |  **Experience Rating** |
 |--------------------------------------------|:--------------------:|
 |**Phone App Technologies**                  |                      |
 |   iOS                                      |None                  |
@@ -43,7 +43,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
  * * *
 
-## Effort Estimation
+## **Effort Estimation**
 |Screen/Report | Complexity | Obj Points | Notes |
 | ---- | ------------- | ----------- | --------------- |
 | Taking/Uploading a picture of a footprint | Medium | 12 | Needs to access the camera and the gallery
@@ -58,14 +58,14 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 * * *
 
-## Effort Calculation 
+## **Effort Calculation**
 | PROD | Obj Points | Formula | Result
 | ----- | -------| --------- | ------- |
 | Low (7) | 108 | (108 - (1-0)/100)/7 | 15.4 PM
 
 * * *
 
-## Business Goals
+## **Business Goals**
 | ID | Business Goal | Description |
 | ---- | ------------- | ----------- |
 | Bus-Usrs | Reputation | The goal is to build a reputation that allows our customers to use our app with trust
@@ -76,7 +76,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 * * *
 
-## Business Risks
+## **Business Risks**
 | ID | Business Risk | Description |
 | ---- | ------------- | ----------- |
 | Bus-R-1 | Database Breaches | Any possible release of customer data within our databases
@@ -88,7 +88,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 * * *
 
-## Business Risk Ratings
+## **Business Risk Ratings**
 | ID | Business Risk | Likelihood | Impact | Severity |
 | -------| ------------- | ----------- |----------- |----------- |
 | Bus-R-1 | Database Breaches |  Likely | There would be a breach in the privacy of the users. This would reduce the confidence people had in using the app. It could also put people in danger. | Major
@@ -100,7 +100,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 * * *
 
-## Technical Risks and Severity
+## **Technical Risks and Severity**
 | ID | Technical Risk | Likelihood | Bus-Mkt | Bus-Users | Bus-Val |
 | ---- | ------------- | ----------- |---|---|---|
 | Tech-R-1 | Returning incorrect data| Low |  |  |  |
@@ -114,4 +114,4 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 * * *
 
-## Initial Architecture
+## **Initial Architecture**
