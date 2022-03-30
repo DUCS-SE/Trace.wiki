@@ -11,20 +11,32 @@ Product Users
 |**Label**|  **User Story**   |
 |----------------|:--------------------:|
 | Take Pictures | *As an Investigator I want to be able to take pictures of the shoe print, when there is an investigation happening, to be able gather some information.* |
-| Save Data | *As an Investigator I would like to be able to save the data I am shown so that I can have access to it anytime.* |
-| Share Data | *As an Investigator I would like to be able to share the data between other investigators or departments. So that we could together analyze the data.* |
-| Contact shoe companies | *As an Investigator after finding out information on what company the shoe was made in, I would like to be able to contact that company and ask them further details.* |
-| View information | *As an Investigator I would like to see the information provided about the shoe print after taking a picture of it. The information would help in solving cases.* |
+| Save Analysis | *As an Investigator I would like to be able to save the analysis/data I am shown so that I can have access to it anytime.* |
+| Share Analysis | *As an Investigator I would like to be able to share the data between other investigators or departments. So that we could together analyze the data.* |
+| Contact Shoe Companies | *As an Investigator after finding out information on what company the shoe was made in, I would like to be able to contact that company and ask them further details.* |
+| View Information | *As an Investigator I would like to see the information provided about the shoe print after taking a picture of it. The information would help in solving cases.* |
 | Stylizing | *As an Investigator I would want to be given the opportunity to stylize the way I see the information on the site. Change the font size, make things bold, underlined, highlighted. Make it a dark or light mode.* |
 | Leave Comments  | *As an Investigator I want to leave a comment under some information, so that could be a way of analyzing. Also, when I share the data other departments would be able to see the comments I make.* |
-| Modify sources  | *As a Developer* |
+| Authenticate/Authorize  | *As an Investigator * |
+| Read Others Comments  | *As an Investigator * |
+| Make an Account  | *As an Investigator * |
+| Be able to be given matches if one option isn't possible  | *As an Investigator * |
+| Follow the Guide  | *As an Investigator * |
+| Modify Sources  | *As a Developer I would to be able to modify sources since information from companies is constantly being updated and changed, that way the information is constantly updated.* |
+| Encrypt Data Exchange  | *As a Developer * |
+| Code Tests  | *As a Developer * |
+| Link Data from Database to the App | *As a Developer * |
+| Edit/ Fix Code Issues| *As a Developer * |
+| Make Guide for the User | *As a Developer * |
+| Make sure User is Verified | *As a Developer * |
 
 * * *
 
 ## Use Case Diagram
 The following diagram provides a graphical depiction of the Trace App requirement model. The requirements/What the user can do: in this model are represented using the white background. The purple represents the constrains the user might experience during the process of using the application. Lastly, orange is meant to show the risk/security issues we would need to work on.
 
-![Trace - User Diagram (3)](https://user-images.githubusercontent.com/60157378/160924825-51b203ba-3bb7-47da-a854-15a453aab283.jpg)
+![Trace - User Diagram (4)](https://user-images.githubusercontent.com/60157378/160930099-7885d184-a2c7-475f-b979-be44c97b44f4.jpg)
+
 
 * * *
 
