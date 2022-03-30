@@ -111,15 +111,16 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 * * *
 
 ## Technical Risk Severity
-| ID          |  Technical Risk       | Bus-MKt | Bus-Users | Bus-Val |
-|------------------------------------|---------|-----------|-------- |
-|   Tech-R-1 | None                  |  TODO   |  TODO     |   TODO  
-|   Tech-R-2 | None                  |  TODO   |  TODO     |   TODO  
-|   Tech-R-3 | Tutorial              |  TODO   |  TODO     |   TODO  
-|   Tech-R-3 | Tutorial              |  TODO   |  TODO     |   TODO  
-|   Tech-R-5 | Small Scale           |  TODO   |  TODO     |   TODO  
-|   Tech-R-6 | Tutorial              |  TODO   |  TODO     |   TODO  
-|   Tech-R-7 | Extensive             |  TODO   |  TODO     |   TODO  
-| Tech-R-8   |                       |  TODO   |  TODO     |   TODO  
+| Risk ID | Risk | Bus-Mkt | Bus-Users | Bus-Val |
+|---|---|---|---|---|
+| Tech-R-1 |  |  |  |  |
+| Tech-R-2 |  |  |  |  |
+| Tech-R-3 |  |  |  |  |
+| Tech-R-4 |  |  |  |  |
+| Tech-R-5 |  |  |  |  |
+| Tech-R-6 |  |  |  |  |
+| Tech-R-7 |  |  |  |  |
+| Tech-R-8 |  |  |  |  |
+
 * * *
 ## Initial Architecture
