@@ -8,7 +8,7 @@ An app that will help with a way of tracking someone, depending on the sole prin
 ## Table of Contents
 * [System Inception](https://github.com/DUCS-SE/Trace/wiki/System-Inception)
 <!---
-* [Updated System Inception](link to page)
+* [Updated System Inception](https://github.com/DUCS-SE/Trace/wiki/Updated-System-Inception)
 --->
 * [Sprint 0](insert link)
   * [Sprint 0 Inception](insert link)
