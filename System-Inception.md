@@ -97,16 +97,16 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 * * *
 
 ## Technical Risks
-| ID | Technical Risk | Likelihood |
-| ---- | ------------- | ----------- |
-| Tech-R-1 | Returning incorrect data| Low
-| Tech-R-2 | Getting hacked| Likely
-| Tech-R-3 | The developers are inexperienced| Very likely
-| Tech-R-4 | The app could be poorly designed or outdated | Moderate
-| Tech-R-5 | Testing is insufficient to cover requirements | High
-| Tech-R-6 | Unreliable Data Storage  | Moderate
-| Tech-R-7 | Poor authentication & authorization | Low
-| Tech-R-8 | Unintended data leakage | Moderate
+| ID | Technical Risk | Likelihood | Bus-Mkt | Bus-Users | Bus-Val |
+| ---- | ------------- | ----------- |---|---|---|
+| Tech-R-1 | Returning incorrect data| Low |  |  |  |
+| Tech-R-2 | Getting hacked| Likely |  |  |  |
+| Tech-R-3 | The developers are inexperienced| Very likely |  |  |  |
+| Tech-R-4 | The app could be poorly designed or outdated | Moderate |  |  |  |
+| Tech-R-5 | Testing is insufficient to cover requirements | High |  |  |  |
+| Tech-R-6 | Unreliable Data Storage  | Moderate |  |  |  |
+| Tech-R-7 | Poor authentication & authorization | Low |  |  |  |
+| Tech-R-8 | Unintended data leakage | Moderate |  |  |  |
 
 * * *
 
