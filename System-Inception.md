@@ -1,14 +1,14 @@
 ## Requirements Model
 Product Users
 | **User** | **Description** | 
-| ---- | ------------- | 
+| :----: | ------------- | 
 | Investigator | An Investigator is person who uses the app to take a picture of a shoe sole and use it in investigations.| 
 | Developer | A Developer is a person who can add additional information. Improve the functionality of the app. They can also modify an existing app. A developer too could use the app for free, however, there is no real need for it. An investigator, however, is not a Developer. | 
 
 * * *
 
 ## Backlog
-|**Label**                                  |  **User Story**   |
+|**Label**|  **User Story**   |
 |----------------|:--------------------:|
 | Take Pictures | *As an Investigator I want to be able to take pictures of the shoe print, when there is an investigation happening, to be able gather some information.* |
 | Save Data | *As an Investigator I would like to be able to save the data I am shown so that I can have access to it anytime.* |
