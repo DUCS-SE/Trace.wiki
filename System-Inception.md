@@ -125,10 +125,10 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Tech-R-2 | Getting hacked| Likely | H | H | H |
 | Tech-R-3 | The developers are inexperienced| Very likely | L | - | L |
 | Tech-R-4 | The app could be poorly designed or outdated | Moderate | L | L | L |
-| Tech-R-5 | Testing is insufficient to cover requirements | High |  |  |  |
-| Tech-R-6 | Unreliable Data Storage  | Moderate |  |  |  |
-| Tech-R-7 | Poor authentication & authorization | Low |  |  |  |
-| Tech-R-8 | Unintended data leakage | Moderate |  |  |  |
+| Tech-R-5 | Testing is insufficient to cover requirements | High | M | - | M |
+| Tech-R-6 | Unreliable Data Storage  | Moderate | - | M | M |
+| Tech-R-7 | Poor authentication & authorization | Low | - | L | L |
+| Tech-R-8 | Unintended data leakage | Moderate | M | M | M |
 
 * * *
 
