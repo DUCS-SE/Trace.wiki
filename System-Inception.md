@@ -67,13 +67,19 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 | Menu | Simple | 1 | A menu that lets the user access the login and guide screens
 | | |
 |3GL Components | Complexity | Obj Points | Notes 
+|The databases | Difficult | 17 | Creating the databases for the shoes, and the users
+|The camera code | Medium | 12 | Code to let the app access the camera and the memory of the device
+| The menu | Simple | 10 | The code that creates the menu and lets it function
+| The results | Medium | 13 | The code to let the app display and save the results
+| The messaging | Medium | 12 | The code to let the app send messages
+| The guide | Simple | 10 | The code to create a guide that shows how the app works
 
 * * *
 
 ## **Effort Calculation**
 | PROD | Obj Points | Formula | Result
 | ----- | -------| --------- | ------- |
-| Low (7) | 108 | (108 - (1-0)/100)/7 | 15.4 PM
+| Low (7) | 90 | (90 - (1-0)/100)/7 | `12.86 PM
 
 * * *
 
