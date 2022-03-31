@@ -79,7 +79,7 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 ## **Effort Calculation**
 | PROD | Obj Points | Formula | Result | Calendar Months |
 | ----- | -------| --------- | ------- | ---------- |
-| Low (7) | 90 | (90 - (1-0)/100)/7 | `12.86 PM | 96 hours per month from the group
+| Low (7) | 90 | (90 - (1-0)/100)/7 | `12.86 PM | 96 hours per month from the group, ((140 * 12.86)/96) = 18.8 calendar months
 
 * * *
 
