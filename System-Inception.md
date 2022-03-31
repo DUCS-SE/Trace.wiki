@@ -56,17 +56,17 @@ The following diagram provides a graphical depiction of the Trace App requiremen
  * * *
 
 ## **Effort Estimation**
-|Screen/Report | Complexity | Obj Points | Notes |
+|Screens | Complexity | Obj Points | Notes |
 | ---- | ------------- | ----------- | --------------- |
-| Taking/Uploading a picture of a footprint | Medium | 12 | Needs to access the camera and the gallery
-| Searching a database | Difficult | 13 | It needs to access a database that might not exist
-| Saving the results | Simple | 11 | It needs to save the results to a file in the memory so they can be viewed later
-| Sending the results to others | Medium | 12 | It needs to be able to send a file with the results to other investigators. Requires sending data.
-|Partial results | Medium | 12 | Giving the closest match from the database if there is not a 100% one.
-| Reading results | Medium | 11 | Displaying data on the screen, collected from the database.
-| Contacting the company that made the shoe, or the store that sold it | Medium | 12 |Requires queries and API calls
-| Creating a guide | Simple | 10 | Creating a guide for the app
-| Creating a login screen | Difficult | 15 | Letting users log in, requires a couple of databases
+| Login screen | Difficult | 4 | Letting users login
+| Picture screen | Medium | 2 | Lets the user take a picture of a footprint, or upload a already taken one 
+| Results screen | Medium | 2 | Displays the results and the user can save them and/or send the results to others
+| Profile screen | Medium | 2 | Lets the user view or edit their profile
+| Messaging screen | Difficult | 4 | A screen that lets the user contact the shoe company
+| Guide screen | Simple | 1 | A tutorial that teaches the user about the app
+| Menu | Simple | 1 | A menu that lets the user access the login and guide screens
+| | |
+|3GL Components | Complexity | Obj Points | Notes 
 
 * * *
 
