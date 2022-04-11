@@ -1,3 +1,0 @@
-### Abuse Cases
-| Case | Story |
-| ----- | ------|
