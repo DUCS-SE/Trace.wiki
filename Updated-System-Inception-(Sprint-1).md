@@ -31,3 +31,19 @@ _**Developer**_
 
 * * *
 
+## Technology Plan
+
+|**Technology**                             |  **Experience Rating** |
+|--------------------------------------------|:--------------------:|
+|       **Phone App Technologies**           |                      |
+|   iOS                                      |None                  |
+|   Android                                  |None                  |
+|       **Application & Web Development**    |                      |
+|   SQL                                      |Tutorial              |
+|   Electron                                 |Tutorial              |
+|   React Native                             |Small Scale           |
+|   BootStrap Framework                      |Tutorial              |
+|   JavaScript                               |Extensive             |
+
+ * * *
+
