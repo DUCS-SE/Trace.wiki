@@ -50,7 +50,6 @@ _**Developer**_
 |   Android                                  |None                  |
 |       **Application & Web Development**    |                      |
 |   SQL                                      |Tutorial              |
-|   Electron                                 |Tutorial              |
 |   React Native                             |Small Scale           |
 |   BootStrap Framework                      |Tutorial              |
 |   JavaScript                               |Extensive             |
