@@ -1,6 +1,6 @@
 ## Use Case Model
 
-
+![Trace - User Diagram (7)](https://user-images.githubusercontent.com/60157378/162805669-8d2ff5c8-5dea-409c-abea-c6ac41b52ee8.jpg)
 
 * * *
 
