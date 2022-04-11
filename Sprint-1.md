@@ -24,7 +24,7 @@ _**Investigator**_
 _**Developer**_
 * There should be a verification email sent to the users account
 * To secure users information security questions must be provided that will identify the user
-* The ability to manually add to the database
+* There needs to be a way to manually add or remove things from the database incase there is a issue (The users should not be able to do this, developers only)
 * An error message should be given if something goes wrong
 * A SQL database needs to be created
 * Routes need to be written to put things into, and get things out of a database
@@ -40,7 +40,9 @@ _**Developer**_
 | Key Logging | As a _Hacker_, I need to create a program that records what people type, so that I get their passwords, and other personal information | 
 | Broken Authentication | Bla Bla | 
 | Clone Phishing (website) | As a _Hacker_, I need to create a fake version of a website, so that I get peoples' information for my own use |
-| SQL Injection | As a _Hacker_, I need to insert malicious code into the database, so that I can disrupt the app or get the info stored in the database | 
+| SQL Injection | As a _Hacker_, I need to insert malicious code into the database, so that I can disrupt the app or get the info stored in the database|
+ 
+
 
 
 * * *
