@@ -60,3 +60,6 @@ _**Developer**_
  * * *
 
 ## Risk Analysis
+
+## System Architecture
+![The system architecture](https://github.com/DUCS-SE/Trace/blob/main/NewProjectArchitechture.png)
