@@ -39,7 +39,8 @@ _**Developer**_
 | Logging/Monitoring Failure | Bla Bla | 
 | Key Logging | As a _Hacker_, I need to create a program that records what people type, so that I get their passwords, and other personal information | 
 | Broken Authentication | Bla Bla | 
-| Clone Phishing (website) | As a _Hacker_, I need to create a fake version of a website, so that I get peoples' information for my own use | 
+| Clone Phishing (website) | As a _Hacker_, I need to create a fake version of a website, so that I get peoples' information for my own use |
+| SQL Injection | As a _Hacker_, I need to insert malicious code into the database, so that I can disrupt the app or get the info stored in the database | 
 
 
 * * *
