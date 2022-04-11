@@ -11,7 +11,7 @@ An app that will help with a way of tracking someone, depending on the sole prin
 * [Updated System Inception](https://github.com/DUCS-SE/Trace/wiki/Updated-System-Inception)
   * [Sprint 0 Inception](insert link)
 
- * [Sprint 1](Insert link)
+ * [Sprint 1](https://github.com/DUCS-SE/Trace/wiki/Sprint-1)
 
 
 
