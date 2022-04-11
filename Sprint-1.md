@@ -4,9 +4,6 @@
 
 * * *
 
-Making an Account:5 <br>
-Authentication: 21
-
 ## Requirements for creating an account
 **User** <br>
 _**Investigator**_
