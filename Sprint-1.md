@@ -2,7 +2,7 @@
 
 ![Trace - User Diagram (7)](https://user-images.githubusercontent.com/60157378/162805978-86581cca-b717-4a4d-a00e-1dcd3a320557.jpg)
 
-Paragraph why we chose these two here
+We chose Authentication to include Create User. The reasoning behind this is due to how our app expands from the user (private investigator) itself. Our app requires the user to be authenticated logged-in to use the features/services Trace provides. We chose to include Create User with Authentication, because implementing authentication already handles most of the work required to create a user. 
 
 * * *
 
