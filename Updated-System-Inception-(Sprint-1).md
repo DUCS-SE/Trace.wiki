@@ -7,11 +7,18 @@ _**Investigator**_
 * Enter Location, State, Company
 * Enter the members of the organization 
 * Create profile 
+* Answer security questions
 * List members of the corporation 
 * Specify what title each member has (if higher member they can lock their data to be only accessible to them)
 * They could choose what way to verify that it is really them (facebook, gmail, hotmail etc...)
 * Provide personal information like your date of birth, physical address and phone number.
 * There should be an option for a "New User Registration" or "Sign In" Button
 * Every User should be given a unique User Id - would be good if it could change every 2-3 months for security purpose
+* Create a password for your account
+
+_**Developer**_
+* There should be a verification email sent to the users account
+* To secure users information security questions must be provided that will identify the user
+* 
 
 * * *
