@@ -28,6 +28,7 @@ _**Developer**_
 * An error message should be given if something goes wrong
 * A SQL database needs to be created
 * Routes need to be written to put things into, and get things out of a database
+* The data needs to be encrypted in order to increase security
 
 * * *
 
