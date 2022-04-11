@@ -134,5 +134,5 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 ## **Initial Architecture**
 
-![Trace - User Diagram (7)](https://user-images.githubusercontent.com/60157378/162806384-cbb84319-719b-47e5-bc9b-6b96d54c8728.jpg)
+![Trace - User Diagram (8)](https://user-images.githubusercontent.com/60157378/162806489-e2bed664-4fab-407f-9da5-0513688c40d2.jpg)
 
