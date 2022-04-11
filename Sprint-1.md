@@ -29,8 +29,13 @@ _**Developer**_
 ## Abuse Cases
 | **Label** | **Abuse Case Story** | 
 | :----: | ------------- | 
-| Bla Bla | Bla Bla| 
-|  Bla Bla | Bla Bla | 
+| Attacked Web Server | Bla Bla| 
+| Exploit Development Code | Bla Bla | 
+| Logging/Monitoring Failure | Bla Bla | 
+| Key Logging | Bla Bla | 
+| Broken Authentication | Bla Bla | 
+| Clone Phishing (website) | Bla Bla | 
+
 
 * * *
 
