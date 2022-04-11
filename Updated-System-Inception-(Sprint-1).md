@@ -1,3 +1,9 @@
+## Use Case Model
+
+
+
+* * *
+
 Making an Account:5 <br>
 Authentication: 21
 
@@ -46,4 +52,3 @@ _**Developer**_
 |   JavaScript                               |Extensive             |
 
  * * *
-
