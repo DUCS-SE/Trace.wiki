@@ -54,3 +54,5 @@ _**Developer**_
 |   JavaScript                               |Extensive             |
 
  * * *
+
+## Risk Analysis
