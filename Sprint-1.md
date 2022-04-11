@@ -54,7 +54,6 @@ _**Developer**_
 
 |**Technology**                             |  **Experience Rating** |
 |--------------------------------------------|:--------------------:|
-|       **Application & Web Development**    |                      |
 |   SQL                                      |Tutorial              |
 |   React Native                             |Small Scale           |
 |   BootStrap Framework                      |Tutorial              |
