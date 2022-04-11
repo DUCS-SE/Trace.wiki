@@ -24,7 +24,10 @@ _**Investigator**_
 _**Developer**_
 * There should be a verification email sent to the users account
 * To secure users information security questions must be provided that will identify the user
-* 
+* The ability to manually add to the database
+* An error message should be given if something goes wrong
+* A SQL database needs to be created
+* Routes need to be written to put things into, and get things out of a database
 
 * * *
 
@@ -36,7 +39,7 @@ _**Developer**_
 | Logging/Monitoring Failure | Bla Bla | 
 | Key Logging | Bla Bla | 
 | Broken Authentication | Bla Bla | 
-| Clone Phishing (website) | Bla Bla | 
+| Clone Phishing (website) | As a Hacker, I am going to create a fake version of a website in order to get people's personal information | 
 
 
 * * *
