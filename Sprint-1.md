@@ -2,6 +2,8 @@
 
 ![Trace - User Diagram (7)](https://user-images.githubusercontent.com/60157378/162805978-86581cca-b717-4a4d-a00e-1dcd3a320557.jpg)
 
+Paragraph why we chose these two here
+
 * * *
 
 ## Requirements for creating an account
