@@ -29,7 +29,7 @@ _**Developer**_
 * A SQL database needs to be created
 * Routes need to be written to put things into, and get things out of a database
 * The data needs to be encrypted in order to increase security
-* The queries to the database need to be screened in order to prevent SQL injections
+* All inputs and queries need to be screened in order to prevent the injection of malicious code
 
 * * *
 
