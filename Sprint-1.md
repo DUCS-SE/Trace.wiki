@@ -29,6 +29,7 @@ _**Developer**_
 * A SQL database needs to be created
 * Routes need to be written to put things into, and get things out of a database
 * The data needs to be encrypted in order to increase security
+* The queries to the database need to be screened in order to prevent SQL injections
 
 * * *
 
@@ -42,6 +43,7 @@ _**Developer**_
 | Broken Authentication | Bla Bla | 
 | Clone Phishing (website) | As a _Hacker_, I need to create a fake version of a website, so that I get peoples' information for my own use |
 | SQL Injection | As a _Hacker_, I need to insert malicious code into the database, so that I can disrupt the app or get the info stored in the database|
+
  
 
 
