@@ -37,9 +37,9 @@ _**Developer**_
 | Attacked Web Server | Bla Bla| 
 | Exploit Development Code | Bla Bla | 
 | Logging/Monitoring Failure | Bla Bla | 
-| Key Logging | Bla Bla | 
+| Key Logging | As a _Hacker_, I need to create a program that records what people type, so that I get their passwords, and other personal information | 
 | Broken Authentication | Bla Bla | 
-| Clone Phishing (website) | As a Hacker, I am going to create a fake version of a website in order to get people's personal information | 
+| Clone Phishing (website) | As a _Hacker_, I need to create a fake version of a website, so that I get peoples' information for my own use | 
 
 
 * * *
