@@ -54,9 +54,6 @@ _**Developer**_
 
 |**Technology**                             |  **Experience Rating** |
 |--------------------------------------------|:--------------------:|
-|       **Phone App Technologies**           |                      |
-|   iOS                                      |None                  |
-|   Android                                  |None                  |
 |       **Application & Web Development**    |                      |
 |   SQL                                      |Tutorial              |
 |   React Native                             |Small Scale           |
