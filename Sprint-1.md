@@ -2,7 +2,12 @@
 
 ![Trace - User Diagram (7)](https://user-images.githubusercontent.com/60157378/162805978-86581cca-b717-4a4d-a00e-1dcd3a320557.jpg)
 
-We chose Authentication to include Create User. The reasoning behind this is due to how our app expands from the user (private investigator) itself. Our app requires the user to be authenticated logged-in to use the features/services Trace provides. We chose to include Create User with Authentication, because implementing authentication already handles most of the work required to create a user. 
+We chose Creating the User and Authentication because we believe that those two Abuse Cases are the first that the user will interact with. First, what the User will have to do is create an account, which has its own steps within itself. In order to prove that they are an actual user and belong to the company they mentioned, and aren't lying about their authority - this is where the authentication part comes in. 
+
+After Calculating how much we priorities the hardness of creating these two we have come up with: <br>
+
+* Authentication has 21 points
+* Creating the User is 5 points
 
 * * *
 
