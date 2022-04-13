@@ -2,7 +2,7 @@
 
 ![Trace - User Diagram (7)](https://user-images.githubusercontent.com/60157378/162805978-86581cca-b717-4a4d-a00e-1dcd3a320557.jpg)
 
-We chose Creating the User and Authentication because we believe that those two Abuse Cases are the first that the user will interact with. First, what the User will have to do is create an account, which has its own steps within itself. In order to prove that they are an actual user and belong to the company they mentioned, and aren't lying about their authority - this is where the authentication part comes in. 
+We chose Creating the User and Authentication because we believe that those two Use Cases are the first that the user will interact with. First, what the User will have to do is create an account, which has its own steps within itself. In order to prove that they are an actual user and belong to the company they mentioned, and aren't lying about their authority - this is where the authentication part comes in. 
 
 After Calculating how much we priorities the hardness of creating these two we have come up with: <br>
 
@@ -41,11 +41,11 @@ _**Developer**_
 ## Abuse Cases
 | **Label** | **Abuse Case Story** | 
 | :----: | ------------- | 
-| Attacked Web Server | Bla Bla| 
-| Exploit Development Code | Bla Bla | 
-| Logging/Monitoring Failure | Bla Bla | 
+| Attacked Web Server | As a _Hacker_, my job would be to break the web server. I could do that by using different methods like: Social Engineering, Spoofing, Phishing, using  trojan horse or a virus or keystroke logging. | 
+| Exploit Development Code | As a _Hacker_, I would need to monitor the application very closely in order to find software vulnerability or a security flaw, in order to exploit development code. | 
+| Logging/Monitoring Failure | As a _Hacker_, I could get very lucky if the developer doesn't monitor their systems good enough to find any suspicious activity. Then I can exploit the system. Also, auditable events, such as logins, failed logins, and high-value transactions are not logged. | 
 | Key Logging | As a _Hacker_, I need to create a program that records what people type, so that I get their passwords, and other personal information | 
-| Broken Authentication | Bla Bla | 
+| Broken Authentication | As a _Hacker_, I would need to get access of the apps code and mess around with the implemented authentication and session management functions. I would need to aim to take over one or more accounts. Giving myself the same privileges as the attacked user. | 
 | Clone Phishing (website) | As a _Hacker_, I need to create a fake version of a website, so that I get peoples' information for my own use |
 | SQL Injection | As a _Hacker_, I need to insert malicious code into the database, so that I can disrupt the app or get the info stored in the database|
 
