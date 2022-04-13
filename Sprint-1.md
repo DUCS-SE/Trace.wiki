@@ -4,7 +4,7 @@
 
 We chose Creating the User and Authentication because we believe that those two Use Cases are the first that the user will interact with. First, what the User will have to do is create an account, which has its own steps within itself. In order to prove that they are an actual user and belong to the company they mentioned, and aren't lying about their authority - this is where the authentication part comes in. 
 
-After Calculating how much we priorities the hardness of creating these two we have come up with: <br>
+After Calculating how much we prioritize the hardness of creating these two we have come up with: <br>
 
 * Authentication has 21 points
 * Creating the User is 5 points
