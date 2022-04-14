@@ -67,6 +67,8 @@ _**Developer**_
  * * *
 
 ## Risk Analysis
-
+| Risk | Description | Likelihood | Severity |
+| -------| -------------| ---------- | ----------- |
+| Keylogging | Malware that records what a user types in to give a hacker the user's information | Likely | Moderate
 ## System Architecture
 ![The system architecture](https://github.com/DUCS-SE/Trace/blob/main/NewProjectArchitechture.png)
