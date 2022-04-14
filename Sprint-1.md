@@ -67,15 +67,15 @@ _**Developer**_
  * * *
 
 ## Risk Analysis
-| Risk | Description | Likelihood | Severity |
-| -------| -------------| ---------- | ----------- |
+| Risk | Description | Likelihood | Severity |  Mitigation
+| -------| -------------| ---------- | ----------- | -------------|
 | Attacked Web Server |  | |
-| Exploit Development Code |  | |
+| Exploit Development Code |  | | | Making sure to remove development code before release
 | Logging/Monitoring Failure | | | 
-| Keylogging | Malware that records what a user types in to give a hacker the user's information | Likely | Moderate
+| Keylogging | Malware that records what a user types in to give a hacker the user's information | Likely | Moderate | 
 | Broken Authentication |  |   | 
 | Clone Phishing (website) |  |  |
-| SQL Injection | |   |
+| SQL Injection | |   | | Screening inputs
 
 ## System Architecture
 ![The system architecture](https://github.com/DUCS-SE/Trace/blob/main/NewProjectArchitechture.png)
