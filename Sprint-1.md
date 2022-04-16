@@ -72,7 +72,7 @@ _**Developer**_
 | Attacked Web Server |  | |
 | Exploit Development Code | Exploiting code put in for development, and not removed before release. This compromises security | Not Likely |Severe | Making sure to remove development code before release
 | Logging/Monitoring Failure | | | 
-| Keylogging | Malware that records what a user types in to give a hacker the user's information | Likely | Moderate | 
+| Keylogging | Malware that records what a user types in to give a hacker the user's information | Likely | Moderate | Use two-factor authentication
 | Broken Authentication | Gaining a user's login information and using it to take over the account  |   | 
 | Clone Phishing (website) | Creating a fake copy of a website so that a hacker can gain someone's information  | Likely | 
 | SQL Injection | Inserting malicious code into the database using SQL queries |  Likely | Severe | Screening inputs
