@@ -50,7 +50,8 @@ _**Developer**_
 | SQL Injection | As a _Hacker_, I need to insert malicious code into the database, so that I can disrupt the app or get the info stored in the database|
 
  
-
+## Abuse Case Diagram
+![Trace - Abuse Diagram (7)](https://github.com/DUCS-SE/Trace/blob/main/AbuseCaseDiagram.png)
 
 
 * * *
