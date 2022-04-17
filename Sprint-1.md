@@ -35,6 +35,7 @@ _**Developer**_
 * Routes need to be written to put things into, and get things out of a database
 * The data needs to be encrypted in order to increase security
 * All inputs and queries need to be screened in order to prevent the injection of malicious code
+* Implement two-factor authentication
 
 * * *
 
