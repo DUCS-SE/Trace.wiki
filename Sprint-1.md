@@ -69,12 +69,12 @@ _**Developer**_
 ## Risk Analysis
 | Risk | Description | Likelihood | Severity |  Mitigation
 | -------| -------------| ---------- | ----------- | -------------|
-| Attacked Web Server |  | |
+| Attacked Web Server | An attack on the web server to disrupt the app | Very Likely | Severe | Pay extra attention to security
 | Exploit Development Code | Exploiting code put in for development, and not removed before release. This compromises security | Not Likely |Severe | Making sure to remove development code before release
-| Logging/Monitoring Failure | | | 
+| Logging/Monitoring Failure | Not paying enough attention to security, leaving the system open to a attack | Likely| Severe | Pay attention and monitor the system
 | Keylogging | Malware that records what a user types in to give a hacker the user's information | Likely | Moderate | Use two-factor authentication
-| Broken Authentication | Gaining a user's login information and using it to take over the account  |   | 
-| Clone Phishing (website) | Creating a fake copy of a website so that a hacker can gain someone's information  | Likely | 
+| Broken Authentication | Gaining a user's login information and using it to take over the account  | Very Likely  | Moderate | Use two-factor authentication 
+| Clone Phishing (website) | Creating a fake copy of a website so that a hacker can gain someone's information  | Likely | Moderate | Advise the users to be careful
 | SQL Injection | Inserting malicious code into the database using SQL queries |  Likely | Severe | Screening inputs
 
 ## System Architecture
