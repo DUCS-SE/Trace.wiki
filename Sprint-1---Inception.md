@@ -86,26 +86,5 @@ _**Developer**_
 
  * * *
 
-## Testing/Acceptance Planning
-
-
- * * *
-
-## Requirements Analysis
-
-
- * * *
-
-## Action Diagram
-
-
- * * *
-
-## Communication Diagram
-
-
- * * *
-
-
 ## System Architecture
 ![The system architecture](https://github.com/DUCS-SE/Trace/blob/main/NewProjectArchitechture.png)
