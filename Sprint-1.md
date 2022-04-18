@@ -79,6 +79,13 @@ _**Developer**_
 | Clone Phishing (website) | Creating a fake copy of a website so that a hacker can gain someone's information  | Likely | Moderate | Advise the users to be careful
 | SQL Injection | Inserting malicious code into the database using SQL queries |  Likely | Severe | Screening inputs
 
+ * * *
+
+## Testing/Acceptance Planning
+
+
+ * * *
+
 ## Requirements Analysis
 
 
