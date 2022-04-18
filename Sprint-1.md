@@ -1,3 +1,8 @@
+## Backlog
+
+
+* * *
+
 ## Use Case Model
 
 ![Trace - User Diagram (7)](https://user-images.githubusercontent.com/60157378/162805978-86581cca-b717-4a4d-a00e-1dcd3a320557.jpg)
@@ -53,11 +58,6 @@ _**Developer**_
  
 ## Abuse Case Diagram
 ![Trace - Abuse Diagram (7)](https://github.com/DUCS-SE/Trace/blob/main/AbuseCaseDiagram.png)
-
-
-* * *
-
-## Backlog
 
 
 * * *
