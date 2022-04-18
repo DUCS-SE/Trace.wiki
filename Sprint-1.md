@@ -79,5 +79,21 @@ _**Developer**_
 | Clone Phishing (website) | Creating a fake copy of a website so that a hacker can gain someone's information  | Likely | Moderate | Advise the users to be careful
 | SQL Injection | Inserting malicious code into the database using SQL queries |  Likely | Severe | Screening inputs
 
+## Requirements Analysis
+
+
+ * * *
+
+## Action Diagram
+
+
+ * * *
+
+## Communication Diagram
+
+
+ * * *
+
+
 ## System Architecture
 ![The system architecture](https://github.com/DUCS-SE/Trace/blob/main/NewProjectArchitechture.png)
