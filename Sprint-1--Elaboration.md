@@ -12,14 +12,14 @@
 #### Tests
 | Requirement | Test |
 | ------------------ | ---------------------------------------------------- |
-| Enter location, state, company | |
-| Enter members of organization | |
+| Enter location, state, company | Entering test info and seeing if it is added correctly or not |
+| Enter members of organization | Entering test info and seeing if it is added correctly or not |
 | Create profile | |
 | Answer security questions | |
-| List members of corp. | |
+| List members of corp. | Entering test info and seeing if it is added correctly or not |
 | Specify title | |
 | Choose verification method | |
-| Entering personal info | |
+| Entering personal info | Entering test info and seeing if it is added correctly or not |
 | Adding new users and sign in existing users | |
 | Unique user ID | |
 | Create a password | |
