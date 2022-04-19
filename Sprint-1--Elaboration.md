@@ -18,7 +18,7 @@
 | Answer security questions | Attempt to set security questions and see if they are added to the user info in the database. Attempt to login with the security questions and see if it works |
 | List members of corp. | Entering test info and seeing if it is added correctly or not |
 | Specify title | Entering test info and seeing if it is added correctly or not |
-| Choose verification method | |
+| Choose verification method | Create test accounts, pick methods for them, attempt to use those methods for them, see if it works |
 | Entering personal info | Entering test info and seeing if it is added correctly or not |
 | Adding new users and sign in existing users | Creating test users, and attempting to login with them |
 | Unique user ID | Create test users, and check the database to see if it created a unique user ID for each one |
