@@ -30,8 +30,8 @@
 | Create database | |
 | Write routes | Use Postman to test the routes |
 | Encrypt data | |
-| Screen inputs and queries | attempt to enter code in a input and see if it is rejected or not |
-| Two-factor authentication | |
+| Screen inputs and queries | Attempt to enter code in a input and see if it is rejected or not |
+| Two-factor authentication | Try to log in with a test account to see if the two-factor auth. works or not |
 
 #### Acceptance Plan
 
