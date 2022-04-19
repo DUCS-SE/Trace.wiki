@@ -12,6 +12,27 @@
 ### Tests
 | Requirement | Test |
 | ------------------ | ---------------------------------------------------- |
+| Enter location, state, company | |
+| Enter members of organization | |
+| Create profile | |
+| Answer security questions | |
+| List members of corp. | |
+| Specify title | |
+| Choose verification method | |
+| Entering personal info | |
+| Adding new users and sign in existing users | |
+| Unique user ID | |
+| Create a password | |
+| Verification email | |
+| Provide security questions | |
+| Manual changes to database | |
+| Error warnings | |
+| Create database | |
+| Write routes | |
+| Encrypt data | |
+| Screen inputs and queries | |
+| Two-factor authentication | |
+
 ### Acceptance Plan
 
  * * *
