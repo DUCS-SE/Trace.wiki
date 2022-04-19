@@ -9,7 +9,7 @@
  * * *
 
 ## Testing/Acceptance Planning
-#### Tests
+#### Testing Plan
 | Requirement | Test |
 | ------------------ | ---------------------------------------------------- |
 | Enter location, state, company | Entering test info and seeing if it is added correctly or not |
