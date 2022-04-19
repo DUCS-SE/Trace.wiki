@@ -17,12 +17,12 @@
 | Create profile | Attempting to create a test account, and seeing if it works or not |
 | Answer security questions | Attempt to set security questions and see if they are added to the user info in the database. Attempt to login with the security questions and see if it works |
 | List members of corp. | Entering test info and seeing if it is added correctly or not |
-| Specify title | |
+| Specify title | Entering test info and seeing if it is added correctly or not |
 | Choose verification method | |
 | Entering personal info | Entering test info and seeing if it is added correctly or not |
-| Adding new users and sign in existing users | |
-| Unique user ID | |
-| Create a password | |
+| Adding new users and sign in existing users | Creating test users, and attempting to login with them |
+| Unique user ID | Create test users, and check the database to see if it created a unique user ID for each one |
+| Create a password | Entering in test passwords for test users, and seeing if it works |
 | Verification email | Create test accounts to see if a verification email is sent |
 | Provide security questions | Attempt to login using them and see if the questions are provided and correct |
 | Manual changes to database | Attempt to manually add info to see if it works |
@@ -30,7 +30,7 @@
 | Create database | Create a SQL database and see if it works |
 | Write routes | Use Postman to test the routes |
 | Encrypt data | Enter test data to see if it is encrypted correctly |
-| Screen inputs and queries | Attempt to enter code in a input and see if it is rejected or not |
+| Screen inputs and queries | Attempt to enter code in a input and see if it is screened out or not |
 | Two-factor authentication | Try to log in with a test account to see if the two-factor authentication works or not |
 
 #### Acceptance Plan
