@@ -28,9 +28,9 @@
 | Manual changes to database | |
 | Error warnings | |
 | Create database | |
-| Write routes | |
+| Write routes | Use Postman to test the routes |
 | Encrypt data | |
-| Screen inputs and queries | |
+| Screen inputs and queries | attempt to enter code in a input and see if it is rejected or not |
 | Two-factor authentication | |
 
 #### Acceptance Plan
