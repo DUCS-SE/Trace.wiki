@@ -24,9 +24,9 @@
 | Unique user ID | |
 | Create a password | |
 | Verification email | Create test accounts to see if a verification email is sent |
-| Provide security questions | |
+| Provide security questions | Attempt to login using them and see if the questions are provided and correct |
 | Manual changes to database | |
-| Error warnings | |
+| Error warnings | Deliberately cause problems to see if it triggers a warning or not |
 | Create database | |
 | Write routes | Use Postman to test the routes |
 | Encrypt data | Enter test data to see if it is encrypted correctly |
