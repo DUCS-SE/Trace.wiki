@@ -25,9 +25,9 @@
 | Create a password | |
 | Verification email | Create test accounts to see if a verification email is sent |
 | Provide security questions | Attempt to login using them and see if the questions are provided and correct |
-| Manual changes to database | |
+| Manual changes to database | Attempt to manually add info to see if it works |
 | Error warnings | Deliberately cause problems to see if it triggers a warning or not |
-| Create database | |
+| Create database | Create a SQL database and see if it works |
 | Write routes | Use Postman to test the routes |
 | Encrypt data | Enter test data to see if it is encrypted correctly |
 | Screen inputs and queries | Attempt to enter code in a input and see if it is rejected or not |
