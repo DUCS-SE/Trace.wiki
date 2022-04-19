@@ -50,8 +50,8 @@ _**Developer**_
 ## Actor Details
 | **Actor** | **Description** | 
 | :----: | ------------- | 
-| | |
-
+| Investigator | An _Investigator_ is a person who uses the application to take pictures of the shoe sole print during an investigation in their case, to be able to find out more information about what type of material the shoe was made from, what year, what company, who sold it. All, in order to find out who is a suspect or who was present during the whole scene in the case. |
+| Developer | A _Developer_ is a person who creates this project and makes a picture become a reality and in the future hopefully helping thousands of cases. A person, who links all the data to the user who uses it. Who fixes bugs and find out how to constantly improve the application. |
 * * *
 
 ## Abuse Cases
