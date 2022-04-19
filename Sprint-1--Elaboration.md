@@ -14,7 +14,7 @@
 | ------------------ | ---------------------------------------------------- |
 | Enter location, state, company | Entering test info and seeing if it is added correctly or not |
 | Enter members of organization | Entering test info and seeing if it is added correctly or not |
-| Create profile | Attempting to create a test account, and seeing if it works or not |
+| Create profile | Attempting to create test accounts, and seeing if they work or not |
 | Answer security questions | Attempt to set security questions and see if they are added to the user info in the database. Attempt to login with the security questions and see if it works |
 | List members of corp. | Entering test info and seeing if it is added correctly or not |
 | Specify title | Entering test info and seeing if it is added correctly or not |
