@@ -9,7 +9,7 @@
  * * *
 
 ## Testing/Acceptance Planning
-### Tests
+#### Tests
 | Requirement | Test |
 | ------------------ | ---------------------------------------------------- |
 | Enter location, state, company | |
@@ -33,7 +33,7 @@
 | Screen inputs and queries | |
 | Two-factor authentication | |
 
-### Acceptance Plan
+#### Acceptance Plan
 
  * * *
 
