@@ -29,7 +29,7 @@
 | Error warnings | |
 | Create database | |
 | Write routes | Use Postman to test the routes |
-| Encrypt data | |
+| Encrypt data | Enter test data to see if it is encrypted correctly |
 | Screen inputs and queries | Attempt to enter code in a input and see if it is rejected or not |
 | Two-factor authentication | Try to log in with a test account to see if the two-factor authentication works or not |
 
