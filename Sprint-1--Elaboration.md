@@ -23,7 +23,7 @@
 | Adding new users and sign in existing users | |
 | Unique user ID | |
 | Create a password | |
-| Verification email | |
+| Verification email | Create test accounts to see if a verification email is sent |
 | Provide security questions | |
 | Manual changes to database | |
 | Error warnings | |
