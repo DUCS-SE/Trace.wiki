@@ -44,6 +44,11 @@ _**Developer**_
 
 * * *
 
+## Actor Details
+
+
+* * *
+
 ## Abuse Cases
 | **Label** | **Abuse Case Story** | 
 | :----: | ------------- | 
