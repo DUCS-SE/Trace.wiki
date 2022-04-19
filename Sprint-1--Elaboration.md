@@ -1,3 +1,13 @@
+## Elaboration Class Diagram
+
+
+ * * *
+
+## Elaboration Architecture
+
+
+ * * *
+
 ## Testing/Acceptance Planning
 
 
