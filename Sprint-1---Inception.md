@@ -1,5 +1,8 @@
 ## Backlog
-
+| **Label** | **User Story** | 
+| :----: | ------------- |
+| Create an Account | As an _Investigator_ I would like to make an account on the application, so that I may use it. To be able to do that, I would have to enter information such as: what company am I working for, what state I am in, what department I am in, what city is the place  located in, my name, details about what position I have. This will allow me to do other things like taking a picture, gaining information etc. | 
+| Authenticate Myself | As an _Investigator_ I would want to make sure the program knows who am I, so that someone else doesn't steal my identity, or the information that i am presented with. My application would need to have some sort of authentication and it could: Password-based authentication. Multi-factor authentication. Certificate-based authentication. Biometric authentication. Token-based authentication. | 
 
 * * *
 
@@ -45,7 +48,9 @@ _**Developer**_
 * * *
 
 ## Actor Details
-
+| **Actor** | **Description** | 
+| :----: | ------------- | 
+| | |
 
 * * *
 
