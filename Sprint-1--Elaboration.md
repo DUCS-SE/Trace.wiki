@@ -80,7 +80,10 @@
  * * *
 
 #### Functionality Tested
-
+* The SQL database
+* The routes that store and retrieve data
+* The users' ability to create an account
+* The user's ability to login using the information they entered
 
  * * *
 
