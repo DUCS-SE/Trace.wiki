@@ -8,6 +8,8 @@
 
 #### Use Case Model
 
+ ![Use-Case-Model](https://raw.githubusercontent.com/DUCS-SE/Trace/main/UseCaseModel.PNG)
+
  * * *
 
 #### Actor Details
