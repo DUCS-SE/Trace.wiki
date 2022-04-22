@@ -1,3 +1,23 @@
+## Actor Details
+
+
+ * * *
+
+## Requirements Analysis
+
+
+ * * *
+
+## Action Diagram
+
+
+ * * *
+
+## Communication Diagram
+
+
+ * * *
+
 ## Elaboration Class Diagram
 
 
@@ -34,21 +54,6 @@
 | Two-factor authentication | Try to log in with a test account to see if the two-factor authentication works or not |
 
 #### Acceptance Plan
-
- * * *
-
-## Requirements Analysis
-
-
- * * *
-
-## Action Diagram
-
-
- * * *
-
-## Communication Diagram
-
 
  * * *
 
