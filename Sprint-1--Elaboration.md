@@ -91,6 +91,7 @@
 * Unit Testing
 * Security Testing
 * Usability Testing
+* Performance Testing
 
  * * *
 
