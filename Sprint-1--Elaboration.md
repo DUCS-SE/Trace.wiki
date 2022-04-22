@@ -14,6 +14,9 @@
 
 #### Actor Details
 
+| Actor | Description |
+|---|---|
+| Investigator | An investigator is a private investigator, a police force, a forensics scientist, or anyone who uses Trace |
 
  * * *
 
