@@ -20,22 +20,26 @@
 
  * * *
 
-## Action Diagram
+#### Action Diagram
 
 
  * * *
 
-## Communication Diagram
+#### Communication Diagram
 
 
  * * *
 
-## Elaboration Class Diagram
+## Design
+
+ * * *
+
+#### Elaboration Class Diagram
 
 
  * * *
 
-## Elaboration Architecture
+#### Elaboration Architecture
 
 
  * * *
