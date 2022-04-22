@@ -6,7 +6,7 @@
 
  * * *
 
-#### Use Case Details
+#### Use Case Model
 
  * * *
 
