@@ -75,7 +75,8 @@
 | Two-factor authentication | Try to log in with a test account to see if the two-factor authentication works or not |
 
 #### Acceptance Plan
-
+* The user can create a new account, and the info is put into a SQL database
+* The user can login using their login info from the database
  * * *
 
 #### Functionality Tested
