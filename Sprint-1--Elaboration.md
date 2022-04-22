@@ -88,7 +88,9 @@
  * * *
 
 #### Testing Methodology
-
+* Unit Testing
+* Security Testing
+* Usability Testing
 
  * * *
 
