@@ -87,6 +87,7 @@
 * The users' ability to create an account
 * The user's ability to login using the information they entered
 * The UI and how easy it is to use
+* The security and how easy it is for a hacker to get someone's login info.
 
  * * *
 
