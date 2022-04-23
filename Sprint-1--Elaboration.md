@@ -78,6 +78,7 @@
 * The user can create a new account, and the info is put into a SQL database
 * The user can login using their login info from the database
 * The user uses two-factor authentication to login.
+* The login info in the database is encrypted
  * * *
 
 #### Functionality Tested
