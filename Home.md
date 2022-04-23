@@ -12,6 +12,7 @@ An app that will help with a way of tracking someone, depending on the sole prin
 
 * [Sprint 1 Inception](https://github.com/DUCS-SE/Trace/wiki/Sprint-1---Inception)
 * [Sprint 1 Elaboration](https://github.com/DUCS-SE/Trace/wiki/Sprint-1--Elaboration)
+* [Sprint 1 Constuction](https://github.com/DUCS-SE/Trace/wiki/Sprint-1-Construction)
 
 
  
