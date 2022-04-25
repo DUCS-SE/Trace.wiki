@@ -29,3 +29,4 @@
 ### Design
 #### User Interface Design
 #### Data Design
+#### Component and Deployment Design (Decomposition)
