@@ -27,8 +27,26 @@ Updated to account for Application Startup
 
  * * *
 
+### Sequence Diagram
+
+ * * *
+
 ### Design
+
+ * * *
+
 #### Class Design (Static Structural Design)
+
+ * * *
+
 #### User Interface Design
+
+ * * *
+
 #### Data Design
+
+ * * *
+
 #### Component and Deployment Design (Decomposition)
+
+ * * *
