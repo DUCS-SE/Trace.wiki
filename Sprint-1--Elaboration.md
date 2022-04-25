@@ -96,10 +96,10 @@
 #### Testing Methodology
 
 We will be doing a couple of tests in order to make sure this part of our application is working well. Some of the testing include:
-* Unit Testing - the purpose is to separate written code in order to test and see if it performs as expected Unit testing is a crucial phase in the development phase because, if done correctly, it may assist uncover early defects in code that would otherwise be hard to find in later stages of analysis.
-* Security Testing - The goal is to identify and analyze potential security flaws so that threats may be countered and the platform does not stop operating or get exploited.
-* Usability Testing - It is used to determine how real users browse the web and make adjustments as a result of the findings. It's critical to ensure that our application is simple to use and that tasks can be performed quickly; otherwise, users will abandon our site and visit a competitor's.
-* Performance Testing - It's purpose is to to locate and eliminate the software application's system failures. See how the system works overall. 
+* **Unit Testing** - the purpose is to separate written code in order to test and see if it performs as expected Unit testing is a crucial phase in the development phase because, if done correctly, it may assist uncover early defects in code that would otherwise be hard to find in later stages of analysis.
+* **Security Testing** - The goal is to identify and analyze potential security flaws so that threats may be countered and the platform does not stop operating or get exploited.
+* **Usability Testing** - It is used to determine how real users browse the web and make adjustments as a result of the findings. It's critical to ensure that our application is simple to use and that tasks can be performed quickly; otherwise, users will abandon our site and visit a competitor's.
+* **Performance Testing** - It's purpose is to to locate and eliminate the software application's system failures. See how the system works overall. 
 
  * * *
 
