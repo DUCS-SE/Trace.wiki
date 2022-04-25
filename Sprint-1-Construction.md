@@ -23,7 +23,7 @@ Updated to account for Application Startup
 
 | Actor | Description |
 |---|---|
-| Investigator | An investigator is a private investigator, a police force, a forensics scientist, or anyone who uses Trace |
+| Investigator | An investigator is a private investigator, a police force, a forensics scientist, or anyone who uses Trace. Someone who will use it to solve cases in their projects. |
 
  * * *
 
