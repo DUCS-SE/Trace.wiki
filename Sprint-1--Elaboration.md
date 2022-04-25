@@ -21,7 +21,7 @@
  * * *
 
 ## Requirements Analysis
-
+* In sprint 1, we will be handling authenticating users and letting them create an account.
 
  * * *
 
