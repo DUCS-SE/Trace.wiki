@@ -83,7 +83,7 @@
 * The login info in the database is encrypted
  * * *
 
-#### Functionality Tested
+### Functionality Tested
 * The SQL database
 * The routes that store and retrieve data
 * The users' ability to create an account
@@ -93,7 +93,7 @@
 
  * * *
 
-#### Testing Methodology
+### Testing Methodology
 
 We will be doing a couple of tests in order to make sure this part of our application is working well. Some of the testing include:
 * **Unit Testing** - the purpose is to separate written code in order to test and see if it performs as expected Unit testing is a crucial phase in the development phase because, if done correctly, it may assist uncover early defects in code that would otherwise be hard to find in later stages of analysis.
