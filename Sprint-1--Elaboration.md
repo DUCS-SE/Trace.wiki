@@ -41,6 +41,7 @@
 
 #### Elaboration Class Diagram
 
+![ClassDiagram](https://raw.githubusercontent.com/DUCS-SE/Trace/main/classdiagram.PNG)
 
  * * *
 
