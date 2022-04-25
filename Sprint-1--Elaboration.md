@@ -27,6 +27,7 @@
 
 #### Action Diagram
 
+![ActionAnalysis](https://raw.githubusercontent.com/DUCS-SE/Trace/main/actiona.PNG)
 
  * * *
 
