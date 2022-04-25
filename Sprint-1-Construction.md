@@ -2,6 +2,8 @@
 
  * * *
 
+![Trace - User Diagram (9)](https://user-images.githubusercontent.com/60157378/165154374-eefb49e6-3af9-4c6b-9683-78e420704cdb.jpg)
+
 ### Sprint Backlog
 
 | Label | User Story |
