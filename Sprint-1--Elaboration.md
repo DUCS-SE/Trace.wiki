@@ -27,7 +27,7 @@
 
 #### Object Analysis
 
-![ActionAnalysis](https://raw.githubusercontent.com/DUCS-SE/Trace/main/actiona.PNG)
+![ObjectAnalysis](https://raw.githubusercontent.com/DUCS-SE/Trace/main/obj.PNG)
 
  * * *
 
