@@ -15,8 +15,7 @@ Updated to account for Application Startup
 
 ### Use Case Model
 
-![Trace - User Diagram (10)](https://user-images.githubusercontent.com/60157378/165157511-fc49d11f-1076-45e7-8adb-1e858c3d2cba.jpg)
-
+![Trace - User Diagram (10)](https://user-images.githubusercontent.com/60157378/165157632-8b46346b-bd05-407d-ac53-15971953eede.jpg)
 
 * * *
 
