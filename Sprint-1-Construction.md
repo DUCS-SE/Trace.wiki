@@ -41,6 +41,8 @@ Updated to account for Application Startup
 
 #### User Interface Design
 
+![Gif of App](https://user-images.githubusercontent.com/60157378/165827504-a9dd3a79-a5d5-4008-b726-e8df66cd0cb5.gif)
+
  * * *
 
 #### Data Design
