@@ -37,6 +37,8 @@ The following diagram provides a graphical depiction of the Trace App requiremen
 
 ![Trace - User Diagram (5)](https://github.com/DUCS-SE/Trace/blob/main/UpdatedInceptionUseCase.PNG)
 
+![Trace - User Diagram (11)](https://user-images.githubusercontent.com/60157378/165831296-ef690aba-1d5b-4ad4-ac73-2e0ef9960fcf.jpg)
+
 * * *
 
 ## Technology Plan
