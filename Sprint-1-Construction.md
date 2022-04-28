@@ -43,6 +43,22 @@ Updated to account for Application Startup
 
 ![Gif of App](https://user-images.githubusercontent.com/60157378/165827504-a9dd3a79-a5d5-4008-b726-e8df66cd0cb5.gif)
 
+* First Page of the Application
+
+![App1](https://user-images.githubusercontent.com/60157378/165828716-633ecd1a-7588-4104-8784-84a72bb998e4.JPG)
+
+* Second page after you press _Sign Up_
+
+![App2](https://user-images.githubusercontent.com/60157378/165828739-2cd6b5d3-3117-4ac9-bb89-0ea9250d015f.JPG)
+
+* Third Page if you pressed _Not a Member_
+
+![App3](https://user-images.githubusercontent.com/60157378/165828757-de4d004d-bc2f-4d69-ac17-57529012cf2f.JPG)
+
+* Forth Page when you pressed _Fill up This Form_
+
+![App4](https://user-images.githubusercontent.com/60157378/165828767-83651d07-1193-41b6-9ec3-02f90e5c42b7.JPG)
+
  * * *
 
 #### Data Design
