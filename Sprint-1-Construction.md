@@ -47,7 +47,7 @@ Updated to account for Application Startup
 
 ![App1](https://user-images.githubusercontent.com/60157378/165828716-633ecd1a-7588-4104-8784-84a72bb998e4.JPG)
 
-* Second page after you press _Sign Up_
+* Second page after you press _Sign In_
 
 ![App2](https://user-images.githubusercontent.com/60157378/165828739-2cd6b5d3-3117-4ac9-bb89-0ea9250d015f.JPG)
 
