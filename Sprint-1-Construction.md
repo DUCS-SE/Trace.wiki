@@ -90,4 +90,6 @@ Updated to account for Application Startup
 
 #### Component and Deployment Design (Decomposition)
 
+![Trace - User Diagram](https://user-images.githubusercontent.com/60157378/166004214-28eae032-161e-4a92-865d-26fdc42a491f.jpg)
+
  * * *
