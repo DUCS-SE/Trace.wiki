@@ -41,7 +41,7 @@ Updated to account for Application Startup
 
 #### User Interface Design
 
-![Gif of App](https://user-images.githubusercontent.com/60157378/165827504-a9dd3a79-a5d5-4008-b726-e8df66cd0cb5.gif)
+![Gif of App 2](https://user-images.githubusercontent.com/60157378/166001584-352e80de-08a2-4c91-b083-e15a9544c26c.gif)
 
 * First Page of the Application
 
