@@ -71,11 +71,11 @@ Updated to account for Application Startup
 | Password | varchar(25) 
 | PlaceOfEmployment | varchar(100)
 | Email | varchar(100)
-| PhoneNum | varchar(15)
+| PhoneNum | integer(15)
 | MaritalStatus | varchar(15)
 | CriminalRecord | bool 
 | Gender | varchar(20)
-| Education level | varchar(50)
+| EducationLevel | varchar(50)
 
 
 
