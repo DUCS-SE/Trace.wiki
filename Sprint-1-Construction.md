@@ -62,6 +62,12 @@ Updated to account for Application Startup
  * * *
 
 #### Data Design
+| Field | Type | 
+| ------- | -------- |
+| FirstName | varchar(20) |
+| LastName | varchar(20)
+| DateOfBirth | date |
+| Address | varchar(100)
 
  * * *
 
