@@ -62,7 +62,7 @@ Updated to account for Application Startup
  * * *
 
 #### Data Design
-| Field | Type | 
+| **Field** | **Type** | 
 | ------- | -------- |
 | FirstName | varchar(20) 
 | LastName | varchar(20) 
@@ -73,6 +73,9 @@ Updated to account for Application Startup
 | Email | varchar(100)
 | PhoneNum | varchar(15)
 | MaritalStatus | varchar(15)
+| CriminalRecord | bool 
+| Gender | varchar(20)
+
 
 
 
