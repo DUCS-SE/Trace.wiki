@@ -68,6 +68,8 @@ Updated to account for Application Startup
 | LastName | varchar(20) 
 | DateOfBirth | date 
 | Address | varchar(100) 
+| Password | varchar(25) 
+
 
 
  * * *
