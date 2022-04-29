@@ -62,6 +62,9 @@ Updated to account for Application Startup
  * * *
 
 #### Data Design
+| Field | Type |
+| ------ | ------- |
+| First name | varchar(20) |
 
  * * *
 
