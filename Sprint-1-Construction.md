@@ -75,6 +75,8 @@ Updated to account for Application Startup
 | MaritalStatus | varchar(15)
 | CriminalRecord | bool 
 | Gender | varchar(20)
+| Education level | varchar(50)
+
 
 
 
