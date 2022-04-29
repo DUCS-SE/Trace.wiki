@@ -28,7 +28,7 @@ Updated to account for Application Startup
  * * *
 
 ### Sequence Diagram
-
+![SequenceDiagram](https://raw.githubusercontent.com/DUCS-SE/Trace/main/sd.PNG)
  * * *
 
 ### Design
