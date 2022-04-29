@@ -69,6 +69,11 @@ Updated to account for Application Startup
 | DateOfBirth | date 
 | Address | varchar(100) 
 | Password | varchar(25) 
+| PlaceOfEmployment | varchar(100)
+| Email | varchar(100)
+| PhoneNum | varchar(15)
+| MaritalStatus | varchar(15)
+
 
 
 
