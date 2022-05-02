@@ -64,25 +64,8 @@ Updated to account for Application Startup
  * * *
 
 #### Data Design
-| **Field** | **Type** | 
-| ------- | -------- |
-| FirstName | varchar(20) 
-| LastName | varchar(20) 
-| DateOfBirth | date 
-| Address | varchar(100) 
-| Password | varchar(25) 
-| PlaceOfEmployment | varchar(100)
-| Email | varchar(100)
-| PhoneNum | integer(15)
-| MaritalStatus | varchar(15)
-| CriminalRecord | bool 
-| Gender | varchar(20)
-| EducationLevel | varchar(50)
 
-
-
-
-
+![Trace - User Diagram (1)](https://user-images.githubusercontent.com/60157378/166170706-ff18f06a-6b1a-4810-baf0-8b54a08b0826.jpg)
 
  * * *
 
