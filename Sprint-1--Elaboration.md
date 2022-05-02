@@ -36,12 +36,6 @@
 
  * * *
 
-#### Sequence Diagram
-
-![](https://raw.githubusercontent.com/DUCS-SE/Trace/main/sd.PNG)
-
- * * *
-
 ## Design
 
  * * *
