@@ -36,7 +36,7 @@
 
  * * *
 
-#### Communication Diagram
+#### Sequence Diagram
 
 
  * * *
