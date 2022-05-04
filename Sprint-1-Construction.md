@@ -35,6 +35,7 @@ Updated to account for Application Startup
 
 #### Class Design (Static Structural Design)
 
+
  * * *
 
 #### User Interface Design
