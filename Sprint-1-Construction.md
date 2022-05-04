@@ -35,6 +35,7 @@ Updated to account for Application Startup
 
 #### Class Design (Static Structural Design)
 
+![Class Design](https://user-images.githubusercontent.com/60157378/166618856-1e69f4b9-28b6-434e-bb5a-c90cc59ec853.jpg)
 
  * * *
 
