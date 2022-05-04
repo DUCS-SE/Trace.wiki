@@ -32,7 +32,8 @@
 
 #### Object Analysis
 
-![ObjectAnalysis](https://raw.githubusercontent.com/DUCS-SE/Trace/main/obj.PNG)
+![Trace - User Diagram (2)](https://user-images.githubusercontent.com/60157378/166618164-a6fb375e-002f-4bbf-8cb9-a2f21a184150.jpg)
+
 
  * * *
 
